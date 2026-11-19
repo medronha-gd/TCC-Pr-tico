@@ -4,6 +4,11 @@
 [ext_resource type="PackedScene" uid="uid://3k8sr6kw142k" path="res://player/player.tscn" id="2_3db0o"]
 [ext_resource type="TileSet" uid="uid://dkad5jcynqfwa" path="res://escada.tres" id="2_7lxv7"]
 [ext_resource type="PackedScene" uid="uid://cwix5wxhd2dyv" path="res://entities/pushable_object.tscn" id="4_7lxv7"]
+[ext_resource type="PackedScene" uid="uid://dn1vtiae2msru" path="res://entities/path_maker.tscn" id="5_f8487"]
+[ext_resource type="PackedScene" uid="uid://c5evp8r3ij1uo" path="res://entities/counter_manager.tscn" id="6_ny27l"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
+size = Vector2(21, 15)
 
 [node name="Node2D" type="Node2D" unique_id=663042306]
 
@@ -24,25 +29,36 @@ tile_map_data = PackedByteArray("AAD5/+7/AQAEAAMAAAD5/+3/AQAEAAMAAAD5/+z/AQAEAAM
 tile_set = ExtResource("2_7lxv7")
 
 [node name="Player" parent="." unique_id=764724378 instance=ExtResource("2_3db0o")]
-position = Vector2(-1108, -580)
+position = Vector2(-208, 38)
 
 [node name="PushableObject" parent="." unique_id=1773729127 instance=ExtResource("4_7lxv7")]
-position = Vector2(-1187, -571)
+position = Vector2(-599, 45)
 
 [node name="PushableObject2" parent="." unique_id=1624404694 instance=ExtResource("4_7lxv7")]
-position = Vector2(-1141, -571)
+position = Vector2(-441, 53)
 
 [node name="PushableObject3" parent="." unique_id=780308814 instance=ExtResource("4_7lxv7")]
-position = Vector2(-1238, -445)
+position = Vector2(-686, 65)
 
 [node name="PushableObject4" parent="." unique_id=35581248 instance=ExtResource("4_7lxv7")]
-position = Vector2(-1089, -571)
+position = Vector2(-779, 69)
 
 [node name="PushableObject5" parent="." unique_id=687675835 instance=ExtResource("4_7lxv7")]
-position = Vector2(-1197, -512)
+position = Vector2(-847, 70)
 
 [node name="PushableObject6" parent="." unique_id=172559180 instance=ExtResource("4_7lxv7")]
-position = Vector2(-1136, -513)
+position = Vector2(-943, 75)
 
 [node name="PushableObject7" parent="." unique_id=123250062 instance=ExtResource("4_7lxv7")]
-position = Vector2(-1194, -446)
+position = Vector2(-275, 57)
+
+[node name="PathMaker" parent="." unique_id=1244830618 instance=ExtResource("5_f8487")]
+position = Vector2(-360, 93)
+
+[node name="Marker2D" type="Marker2D" parent="PathMaker" unique_id=1442373382]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PathMaker" unique_id=1128705041]
+position = Vector2(0.5, -1.5)
+shape = SubResource("RectangleShape2D_yf5fn")
+
+[node name="CounterManager" parent="." unique_id=2023372081 instance=ExtResource("6_ny27l")]

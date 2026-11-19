@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dn1vtiae2msru"]
+
+[ext_resource type="Script" uid="uid://iryunuv0w2ow" path="res://entities/path_maker.gd" id="1_s4ipr"]
+
+[node name="PathMaker" type="Area2D" unique_id=1244830618 groups=["PathMakers"]]
+collision_layer = 0
+collision_mask = 4
+input_pickable = false
+script = ExtResource("1_s4ipr")

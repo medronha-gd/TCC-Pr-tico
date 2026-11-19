@@ -16,7 +16,7 @@ var body: RigidBody2D = null
 # para nao pegar qualquer RigidBody2D
 func _find_body() -> RigidBody2D:
 	for ray in [r_ray, l_ray]:
-		if ray.is_colliding() and ray.get_collider() is RigidBody2D:
+		if ray.is_colliding() and ray.get_collider() is PushableObject and ray.get_collider().can_be_picked == true:
 			return ray.get_collider()
 	return null
 

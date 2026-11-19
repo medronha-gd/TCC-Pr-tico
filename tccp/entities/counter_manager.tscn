@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c5evp8r3ij1uo"]
+
+[ext_resource type="Script" uid="uid://dx6j3mn8icncs" path="res://entities/counter_manager.gd" id="1_rrfte"]
+
+[node name="CounterManager" type="Node" unique_id=2023372081]
+script = ExtResource("1_rrfte")
