@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://uioeamfbsroi"
-path="res://.godot/imported/cavaleirodo_CAMINHADA-Sheet.png-593b8deba7442447f27b15716a2158a2.ctex"
+uid="uid://df7nmadh77m5y"
+path="res://.godot/imported/icon_paused.png-54e9e0fec2d5b1b4eac3f9b1578ba959.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://player/cavaleirodo_CAMINHADA-Sheet.png"
-dest_files=["res://.godot/imported/cavaleirodo_CAMINHADA-Sheet.png-593b8deba7442447f27b15716a2158a2.ctex"]
+source_file="res://addons/icons/icon_paused.png"
+dest_files=["res://.godot/imported/icon_paused.png-54e9e0fec2d5b1b4eac3f9b1578ba959.ctex"]
 
 [params]
 
