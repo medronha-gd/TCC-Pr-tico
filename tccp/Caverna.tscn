@@ -24,7 +24,7 @@ tile_map_data = PackedByteArray("AAD5/+7/AQAEAAMAAAD5/+3/AQAEAAMAAAD5/+z/AQAEAAM
 tile_set = ExtResource("2_7lxv7")
 
 [node name="Player" parent="." unique_id=764724378 instance=ExtResource("2_3db0o")]
-position = Vector2(-1180, -334)
+position = Vector2(-1108, -580)
 
 [node name="PushableObject" parent="." unique_id=1773729127 instance=ExtResource("4_7lxv7")]
 position = Vector2(-1187, -571)
@@ -45,4 +45,4 @@ position = Vector2(-1197, -512)
 position = Vector2(-1136, -513)
 
 [node name="PushableObject7" parent="." unique_id=123250062 instance=ExtResource("4_7lxv7")]
-position = Vector2(-1182, -445)
+position = Vector2(-1194, -446)
