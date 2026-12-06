@@ -1,0 +1,118 @@
+[gd_scene format=4 uid="uid://bpr3huvxugg5y"]
+
+[ext_resource type="TileSet" uid="uid://byn8p4amyi88q" path="res://new_tile_set.tres" id="1_in78y"]
+[ext_resource type="Script" uid="uid://bj1yklqw55b33" path="res://levels/minas.gd" id="1_nkqky"]
+[ext_resource type="PackedScene" uid="uid://3k8sr6kw142k" path="res://player/player.tscn" id="2_mnemt"]
+[ext_resource type="PackedScene" uid="uid://cwix5wxhd2dyv" path="res://entities/pushable_object.tscn" id="3_mnemt"]
+[ext_resource type="TileSet" uid="uid://dkad5jcynqfwa" path="res://escada.tres" id="4_y60hn"]
+[ext_resource type="PackedScene" uid="uid://v5ys74nj8fcg" path="res://components/killlzone.tscn" id="5_33b3i"]
+[ext_resource type="PackedScene" uid="uid://c22rm8g8wm35q" path="res://components/box_killzone.tscn" id="6_33b3i"]
+[ext_resource type="PackedScene" uid="uid://dn1vtiae2msru" path="res://entities/path_maker.tscn" id="7_30451"]
+[ext_resource type="PackedScene" uid="uid://chdhp5nwsdf2b" path="res://characters/jovem_lenhador.tscn" id="8_4cwpn"]
+[ext_resource type="PackedScene" uid="uid://c5evp8r3ij1uo" path="res://entities/counter_manager.tscn" id="10_6hdjr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(434, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
+size = Vector2(434, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d0u6y"]
+size = Vector2(697, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3gngh"]
+size = Vector2(697, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fcnqv"]
+size = Vector2(176, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_57qmd"]
+size = Vector2(20, 10)
+
+[node name="Minas" type="Node2D" unique_id=1921150628 node_paths=PackedStringArray("counter_manager", "jovem_lenhador", "point")]
+script = ExtResource("1_nkqky")
+counter_manager = NodePath("CounterManager")
+jovem_lenhador = NodePath("JovemLenhador")
+point = NodePath("RespawnJovemLenhador")
+
+[node name="Player" parent="." unique_id=764724378 instance=ExtResource("2_mnemt")]
+position = Vector2(-314, -14)
+
+[node name="Col" type="TileMapLayer" parent="." unique_id=1127152206]
+tile_map_data = PackedByteArray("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")
+tile_set = ExtResource("1_in78y")
+
+[node name="PushableObject" parent="." unique_id=1773729127 instance=ExtResource("3_mnemt")]
+position = Vector2(-127, 8)
+
+[node name="PushableObject2" parent="." unique_id=1971101383 instance=ExtResource("3_mnemt")]
+position = Vector2(136, -131)
+
+[node name="Ladders" type="TileMapLayer" parent="." unique_id=854240370]
+tile_map_data = PackedByteArray("AAATAAAAAQAEAAMAAAATAAEAAQAEAAMAAAATAAIAAQAEAAMAAAATAP//AQAEAAMAAAATAAMAAQAEAAMAAAATAAQAAQAEAAMAAAATAAUAAQAEAAQAAAATAAYAAQAEAAQAAAATAAcAAQAEAAQAAAA=")
+tile_set = ExtResource("4_y60hn")
+
+[node name="Killzones" type="Node" parent="." unique_id=271249659]
+
+[node name="Killlzone" parent="Killzones" unique_id=2072278641 node_paths=PackedStringArray("respawn_point") instance=ExtResource("5_33b3i")]
+position = Vector2(-180, 53)
+respawn_point = NodePath("../../RespawnPoints/RP")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzones/Killlzone" unique_id=1998978202]
+position = Vector2(-147, 0)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="BoxKillzone" parent="Killzones" unique_id=1607312258 node_paths=PackedStringArray("respawn_point") instance=ExtResource("6_33b3i")]
+position = Vector2(-326, 53)
+respawn_point = NodePath("../../RespawnPoints/RP")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzones/BoxKillzone" unique_id=599623373]
+position = Vector2(-1, 0)
+shape = SubResource("RectangleShape2D_yf5fn")
+debug_color = Color(0.89825636, 0.0001865548, 0.7711177, 0.41960785)
+
+[node name="Killlzone2" parent="Killzones" unique_id=513780542 node_paths=PackedStringArray("respawn_point") instance=ExtResource("5_33b3i")]
+position = Vector2(433, 163)
+respawn_point = NodePath("../../RespawnPoints/RP2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzones/Killlzone2" unique_id=1860712728]
+position = Vector2(338.5, 0)
+shape = SubResource("RectangleShape2D_d0u6y")
+
+[node name="BoxKillzone2" parent="Killzones" unique_id=2052043260 node_paths=PackedStringArray("respawn_point") instance=ExtResource("6_33b3i")]
+position = Vector2(433, 163)
+respawn_point = NodePath("../../RespawnPoints/RP2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzones/BoxKillzone2" unique_id=764418880]
+position = Vector2(338.5, 0)
+shape = SubResource("RectangleShape2D_3gngh")
+debug_color = Color(0.8838513, 0.00032382368, 0.81378925, 0.41960785)
+
+[node name="Killlzone3" parent="Killzones" unique_id=1338817529 instance=ExtResource("5_33b3i")]
+position = Vector2(-375, 255)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzones/Killlzone3" unique_id=571048306]
+shape = SubResource("RectangleShape2D_fcnqv")
+
+[node name="RespawnPoints" type="Node" parent="." unique_id=160195119]
+
+[node name="RP" type="Marker2D" parent="RespawnPoints" unique_id=1375341659]
+position = Vector2(-313, -9)
+
+[node name="RP2" type="Marker2D" parent="RespawnPoints" unique_id=536104700]
+position = Vector2(388, 118)
+
+[node name="PathMaker" parent="." unique_id=1244830618 instance=ExtResource("7_30451")]
+position = Vector2(-376, 237)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PathMaker" unique_id=2006912044]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_57qmd")
+
+[node name="JovemLenhador" parent="." unique_id=743794769 instance=ExtResource("8_4cwpn")]
+position = Vector2(-650, 230)
+
+[node name="CounterManager" parent="." unique_id=2023372081 instance=ExtResource("10_6hdjr")]
+
+[node name="RespawnJovemLenhador" type="Marker2D" parent="." unique_id=1105516523]
+position = Vector2(-339, -1)

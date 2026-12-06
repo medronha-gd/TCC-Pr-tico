@@ -58,6 +58,7 @@ enabled=PackedStringArray("res://addons/dialogue_manager/plugin.cfg")
 folder_colors={
 "res://addons/": "gray",
 "res://autoloads/": "yellow",
+"res://characters/": "red",
 "res://dialogues/": "purple",
 "res://gui/": "green",
 "res://player/": "blue"

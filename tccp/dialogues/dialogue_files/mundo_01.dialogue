@@ -11,6 +11,7 @@ else:
 	Velho Lenhador: Meu neto ainda não voltou... E você tinha razão, essa chuva está anormal mesmo. Há pouco, ouvi um estrondo tão forte que me deixou bastante assustado. Começo a achar que talvez fosse melhor evacuarmos, mas não posso ir embora sem ele. Você poderia procurá-lo para mim? Eu até iria atrás dele, mas...
 	
 	- Você: Por que você não pode buscá-lo?
+	
 		Ah, meu corpo já não é mais o mesmo... Faz algum tempo que venho sofrendo com umas dores que me impedem de fazer muita coisa. Antes eu conseguia trabalhar o dia inteiro sem reclamar, mas agora mal consigo sair de casa. Não queria que meu neto tivesse que se preocupar tanto comigo.
 
 Você: Eu poderia procurar por ele
@@ -32,7 +33,7 @@ if Flags.aceitou_buscar_neto == true:
 		Pescador: O rapaz? Ah, passou por aqui faz um tempo e me pediu uma tocha. Deve estar aprontando alguma coisa por aí! Mas, pensando bem, acho que a mina é o único lugar aqui perto onde precisaria de uma. Dizem que tem um monstro enorme escondido lá dentro! Vai ver ele foi atrás de alguma aventura, haha!
 
 else:
-	% Pescador: Agora é tarde demais, será sempre tarde demais, felizmente!
+	%-1 Pescador: Agora é tarde demais, será sempre tarde demais, felizmente!
 	% Pescador: Olá.
 	% Pescador: ...
 	% Pescador: Que chuva hein!
@@ -41,7 +42,7 @@ else:
 => END
 
 
-~ Judite
+~ judite
 
 
 if Flags.aceitou_buscar_neto == true:
@@ -70,6 +71,23 @@ if WorldState.current_state == WorldState.TimeState.ONE:
 else:
 	
 	Carpinteira: Que estrondo foi esse?! Espero que não tenha acontecido nada sério... Com essa chuva, provavelmente não vai demorar até aparecer mais alguma coisa precisando de conserto. E eu ainda tenho tanto trabalho para terminar! Melhor voltar logo antes que comecem a aparecer mais problemas.
+
+
+=> END
+
+
+~ jovem_lenhador
+
+if Flags.salvou_neto_caverna == false:
+	Jovem Lenhador: Ah! Tu veio me procurar? Eu estou bem, mas a água acabou tomando o caminho de volta. Tentei atravessar, mas não quero arriscar apagar minha tocha ou perder os fungos que encontrei. Preciso levar isso pra casa... Já tentei encontrar outro jeito de sair, mas não consegui. Acho que vou precisar da tua ajuda.
+
+	$> Flags.salvou_neto_caverna = true
+	$> Fader._fade_in_out()
+
+
+else:
+	Jovem Lenhador: Obrigado por me ajudar... Pelo menos consegui guardar os fungos que encontrei. São para preparar um remédio que talvez ajude meu avô com as dores.  Eu queria muito poder fazer alguma coisa por ele.
+
 
 
 => END

@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://c1iwo25sh1gpn"]
+
+[ext_resource type="Texture2D" uid="uid://dk4ir6yt1s2ri" path="res://levels/tete 2/pescador1.png" id="1_w3yrn"]
+[ext_resource type="Script" uid="uid://cqcur1rm7433g" path="res://addons/dialogue_manager/nodes/actionable/dialogue_actionable_2d.gd" id="2_wli4h"]
+[ext_resource type="Resource" uid="uid://c2gjuhbij250x" path="res://dialogues/dialogue_files/mundo_01.dialogue" id="3_1r1h1"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g4v7s"]
+radius = 14.0
+
+[node name="Pescador" type="Node2D" unique_id=238585255]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=5650259]
+scale = Vector2(0.165, 0.165)
+texture = ExtResource("1_w3yrn")
+
+[node name="DialogueActionable2D" type="Area2D" parent="." unique_id=533399056]
+collision_layer = 16
+collision_mask = 2
+script = ExtResource("2_wli4h")
+dialogue_resource = ExtResource("3_1r1h1")
+dialogue_cue = "pescador"
+metadata/_custom_type_script = "uid://cqcur1rm7433g"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DialogueActionable2D" unique_id=33446225]
+shape = SubResource("CircleShape2D_g4v7s")

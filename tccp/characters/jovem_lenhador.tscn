@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://chdhp5nwsdf2b"]
+
+[ext_resource type="Texture2D" uid="uid://cjvmkyfii66y7" path="res://levels/tete 2/jovem.png" id="1_imvuq"]
+[ext_resource type="Script" uid="uid://cqcur1rm7433g" path="res://addons/dialogue_manager/nodes/actionable/dialogue_actionable_2d.gd" id="2_ddr46"]
+[ext_resource type="Resource" uid="uid://c2gjuhbij250x" path="res://dialogues/dialogue_files/mundo_01.dialogue" id="3_ddr46"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g4v7s"]
+radius = 12.0
+
+[node name="JovemLenhador" type="Node2D" unique_id=743794769]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1699607834]
+scale = Vector2(0.165, 0.165)
+texture = ExtResource("1_imvuq")
+
+[node name="DialogueActionable2D" type="Area2D" parent="." unique_id=1058275314]
+collision_layer = 16
+collision_mask = 2
+script = ExtResource("2_ddr46")
+dialogue_resource = ExtResource("3_ddr46")
+dialogue_cue = "jovem_lenhador"
+metadata/_custom_type_script = "uid://cqcur1rm7433g"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DialogueActionable2D" unique_id=1629832319]
+shape = SubResource("CircleShape2D_g4v7s")

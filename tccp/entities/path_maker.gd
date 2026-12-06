@@ -3,7 +3,6 @@ class_name PathMaker
 
 signal plat_counter_changed(amount: int)
 
-var marker
 
 static var plataform_counter: int = 0
 # Só pra clarificar variaveis estaticas tem seu valor compartilhado em cada uma das suas instancias
@@ -15,12 +14,6 @@ func _ready() -> void:
 	_connect_signals()
 	
 	plataform_counter = 0
-	
-	
-	for child in get_children():
-		if child is Marker2D:
-			marker = child
-			break
 
 
 func _connect_signals() -> void:
@@ -32,9 +25,9 @@ func _replace_body(body: RigidBody2D) -> void:
 	
 	var new_plat: StaticBody2D = STATIC_PLATAFORM.instantiate()
 	
-	marker.add_child(new_plat)
+	self.add_child(new_plat)
 	
-	new_plat.global_position = marker.global_position
+	new_plat.global_position = self.global_position
 	
 	plataform_counter += 1
 	plat_counter_changed.emit(plataform_counter)

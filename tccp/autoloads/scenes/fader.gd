@@ -22,6 +22,8 @@ func _ready() -> void:
 	
 
 
+## Pq caralhos eu escrevi isso, não  era mais fácil só chamar as outras funções?
+## não vou mudar, vai que tem algum motivo.
 func fade(fade_type: FadeType) -> void:
 	c_rect.show()
 	

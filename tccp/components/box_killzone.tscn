@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://c22rm8g8wm35q"]
+
+[ext_resource type="Script" uid="uid://c3bp6xjtptu2v" path="res://components/box_killzone.gd" id="1_sxiga"]
+
+[node name="BoxKillzone" type="Area2D" unique_id=1607312258]
+collision_layer = 32
+collision_mask = 4
+script = ExtResource("1_sxiga")

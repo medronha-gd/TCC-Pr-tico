@@ -16,3 +16,4 @@ var in_killzone: bool = false
 
 #region Flags de dialogo
 var aceitou_buscar_neto: bool = false
+var salvou_neto_caverna: bool = false
