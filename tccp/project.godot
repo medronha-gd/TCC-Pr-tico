@@ -23,6 +23,7 @@ SignalBus="*uid://868i16j2hggt"
 DialogueManager="*uid://c3rodes2l3gxb"
 Flags="*uid://bxs7w08uekpjl"
 Fader="*uid://ckwvcxwjtnuy5"
+WorldState="*uid://c05465ye1jvvj"
 
 [dialogic]
 

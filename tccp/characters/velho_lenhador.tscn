@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://8ivtgf6ikqx8"]
+
+[ext_resource type="Texture2D" uid="uid://b5ld7gjetq4vu" path="res://levels/tete 2/lenhador1.png" id="1_syeqc"]
+[ext_resource type="Script" uid="uid://cqcur1rm7433g" path="res://addons/dialogue_manager/nodes/actionable/dialogue_actionable_2d.gd" id="2_ukysg"]
+[ext_resource type="Resource" uid="uid://c2gjuhbij250x" path="res://dialogues/dialogue_files/mundo_01.dialogue" id="3_otwkp"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_a14so"]
+radius = 86.774666
+
+[node name="VelhoLenhador" type="Node2D" unique_id=2025067537]
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=234679790]
+position = Vector2(0, 3.0000002)
+scale = Vector2(0.165, 0.165)
+texture = ExtResource("1_syeqc")
+
+[node name="DialogueActionable2D" type="Area2D" parent="Sprite" unique_id=31824876]
+collision_layer = 16
+collision_mask = 2
+script = ExtResource("2_ukysg")
+dialogue_resource = ExtResource("3_otwkp")
+dialogue_cue = "velho_lenhador"
+metadata/_custom_type_script = "uid://cqcur1rm7433g"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite/DialogueActionable2D" unique_id=1387870778]
+shape = SubResource("CircleShape2D_a14so")

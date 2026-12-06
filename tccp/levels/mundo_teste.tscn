@@ -11,6 +11,7 @@
 [ext_resource type="Resource" uid="uid://c2gjuhbij250x" path="res://dialogues/dialogue_files/mundo_01.dialogue" id="8_2yicm"]
 [ext_resource type="PackedScene" uid="uid://bq3cypawjai3x" path="res://components/chronometer.tscn" id="9_2yicm"]
 [ext_resource type="PackedScene" uid="uid://v5ys74nj8fcg" path="res://components/killlzone.tscn" id="11_84gu4"]
+[ext_resource type="PackedScene" uid="uid://8ivtgf6ikqx8" path="res://characters/velho_lenhador.tscn" id="12_cit7m"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_84gu4"]
 texture = ExtResource("4_pputc")
@@ -43,7 +44,7 @@ scale = Vector2(11.317708, 15.140625)
 texture = ExtResource("1_bko6v")
 
 [node name="Player" parent="." unique_id=764724378 instance=ExtResource("3_ky3nt")]
-position = Vector2(19, 375)
+position = Vector2(356, 198)
 
 [node name="Tiles" type="Node" parent="." unique_id=1562391434]
 
@@ -67,12 +68,12 @@ position = Vector2(828, 143)
 
 [node name="DialogueActionable2D" type="Area2D" parent="." unique_id=457296776]
 unique_name_in_owner = true
-position = Vector2(535, 192)
+position = Vector2(643, 257)
 collision_layer = 16
 collision_mask = 2
 script = ExtResource("7_txnv3")
 dialogue_resource = ExtResource("8_2yicm")
-dialogue_cue = "start"
+dialogue_cue = "velho_lenhador"
 metadata/_custom_type_script = "uid://cqcur1rm7433g"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="DialogueActionable2D" unique_id=642652157]
@@ -106,5 +107,8 @@ shape = SubResource("RectangleShape2D_84gu4")
 
 [node name="SafeReturn" type="Marker2D" parent="." unique_id=419565756]
 position = Vector2(149, 337)
+
+[node name="VelhoLenhador" parent="." unique_id=2025067537 instance=ExtResource("12_cit7m")]
+position = Vector2(418, 211)
 
 [connection signal="body_entered" from="DialogueActionable2D" to="." method="_on_dialogue_actionable_2d_body_entered"]

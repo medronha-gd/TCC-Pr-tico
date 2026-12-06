@@ -1,9 +1,75 @@
-~ start
-Isso é um teste
+~ velho_lenhador
 
-[font_size=100][b]Esse texto é grande[/b][/font_size]
 
-[pulse freq=1.0 color=#ffffff40 ease=-2.0]texto pulsante[/pulse]
+if WorldState.current_state == WorldState.TimeState.ONE:
+	Velho Lenhador: Uma chuva dessas não é motivo para tanto alarde. Acho que não tem por que essa barragem estourar agora. Mas, ainda assim, meu neto saiu faz um tempo para trabalhar... Mesmo com essa chuva, acabo ficando um pouco preocupado, sabe?
+	
+	- Seu neto?
+		Velho Lenhador: Ele saiu mais cedo para trabalhar. É um rapaz esforçado, às vezes até demais. Eu já disse para não se preocupar tanto comigo, mas parece que não adianta.
 
-[wave amp=50.0 freq=5.0 connected=1]texto wave[/wave].
+else:
+	Velho Lenhador: Meu neto ainda não voltou... E você tinha razão, essa chuva está anormal mesmo. Há pouco, ouvi um estrondo tão forte que me deixou bastante assustado. Começo a achar que talvez fosse melhor evacuarmos, mas não posso ir embora sem ele. Você poderia procurá-lo para mim? Eu até iria atrás dele, mas...
+	
+	- Você: Por que você não pode buscá-lo?
+		Ah, meu corpo já não é mais o mesmo... Faz algum tempo que venho sofrendo com umas dores que me impedem de fazer muita coisa. Antes eu conseguia trabalhar o dia inteiro sem reclamar, mas agora mal consigo sair de casa. Não queria que meu neto tivesse que se preocupar tanto comigo.
+
+Você: Eu poderia procurar por ele
+
+Velho Lenhador: Agradeço muito, meu filho. Ele deve ter ido trabalhar em algum lugar por aí. Se encontrar ele, diga que estou esperando. E, por favor, tome cuidado com essa chuva.
+
+$> Flags.aceitou_buscar_neto = true
+
+
+=> END
+
+
+~ pescador
+
+
+if Flags.aceitou_buscar_neto == true:
+	- Você viu o neto do lenhador?
+
+		Pescador: O rapaz? Ah, passou por aqui faz um tempo e me pediu uma tocha. Deve estar aprontando alguma coisa por aí! Mas, pensando bem, acho que a mina é o único lugar aqui perto onde precisaria de uma. Dizem que tem um monstro enorme escondido lá dentro! Vai ver ele foi atrás de alguma aventura, haha!
+
+else:
+	% Pescador: Agora é tarde demais, será sempre tarde demais, felizmente!
+	% Pescador: Olá.
+	% Pescador: ...
+	% Pescador: Que chuva hein!
+
+
+=> END
+
+
+~ Judite
+
+
+if Flags.aceitou_buscar_neto == true:
+	- Você viu o neto do lenhador?
+	
+		Judite: O jovem lenhador? Ah, faz algum tempo que ele veio até aqui procurando alguns livros. Queria encontrar alguma coisa que ajudasse a aliviar as dores do avô. Pelo que entendi, descobriu que um certo fungo poderia ajudar e que ele crescia nas antigas minas. Você não acha que ele foi até lá com essa chuva, não é?
+
+else:
+	% Judite: Olá!
+	% Judite: Clima estranho...
+	% Judite: ...
+	% Judite: Oi.
+	
+
+
+=> END
+
+
+~ carpinteira
+
+
+if WorldState.current_state == WorldState.TimeState.ONE:
+	
+	Carpinteira: Desculpa, agora não posso conversar. Tenho bastante coisa para terminar por aqui.
+
+else:
+	
+	Carpinteira: Que estrondo foi esse?! Espero que não tenha acontecido nada sério... Com essa chuva, provavelmente não vai demorar até aparecer mais alguma coisa precisando de conserto. E eu ainda tenho tanto trabalho para terminar! Melhor voltar logo antes que comecem a aparecer mais problemas.
+
+
 => END

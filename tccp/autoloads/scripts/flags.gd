@@ -12,3 +12,7 @@ var climbing: bool = false
 
 # Usado em killzone.gd e animation_manager.gd
 var in_killzone: bool = false
+
+
+#region Flags de dialogo
+var aceitou_buscar_neto: bool = false
