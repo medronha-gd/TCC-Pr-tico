@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://8ivtgf6ikqx8"]
 
-[ext_resource type="Texture2D" uid="uid://b5ld7gjetq4vu" path="res://levels/tete 2/lenhador1.png" id="1_syeqc"]
+[ext_resource type="Texture2D" uid="uid://b5ld7gjetq4vu" path="res://characters/portraits/lenhador1.png" id="1_syeqc"]
 [ext_resource type="Script" uid="uid://cqcur1rm7433g" path="res://addons/dialogue_manager/nodes/actionable/dialogue_actionable_2d.gd" id="2_ukysg"]
 [ext_resource type="Resource" uid="uid://c2gjuhbij250x" path="res://dialogues/dialogue_files/mundo_01.dialogue" id="3_otwkp"]
 

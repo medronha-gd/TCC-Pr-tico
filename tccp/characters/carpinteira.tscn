@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cy4edxlx5lya3"]
 
-[ext_resource type="Texture2D" uid="uid://iti2k53uxtpt" path="res://levels/tete 2/carpinteira.png" id="1_scfbs"]
+[ext_resource type="Texture2D" uid="uid://iti2k53uxtpt" path="res://characters/portraits/carpinteira.png" id="1_scfbs"]
 [ext_resource type="Script" uid="uid://cqcur1rm7433g" path="res://addons/dialogue_manager/nodes/actionable/dialogue_actionable_2d.gd" id="2_n8k70"]
 [ext_resource type="Resource" uid="uid://c2gjuhbij250x" path="res://dialogues/dialogue_files/mundo_01.dialogue" id="3_64ume"]
 

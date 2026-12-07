@@ -1,0 +1,10 @@
+[gd_resource type="TileSet" format=3 uid="uid://bv68td3uaro2s"]
+
+[ext_resource type="Texture2D" uid="uid://byx2wkb8k4v1m" path="res://addons/Enviroment sprite sheets/watertile.png" id="1_dxxfi"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sq475"]
+texture = ExtResource("1_dxxfi")
+0:0/0 = 0
+
+[resource]
+sources/0 = SubResource("TileSetAtlasSource_sq475")

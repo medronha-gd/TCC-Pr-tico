@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cbg5w3gwv200j"]
 
-[ext_resource type="Texture2D" uid="uid://x70igfgbyxni" path="res://levels/tete 2/duquesa.png" id="1_vnny7"]
+[ext_resource type="Texture2D" uid="uid://x70igfgbyxni" path="res://characters/portraits/duquesa.png" id="1_vnny7"]
 [ext_resource type="Script" uid="uid://cqcur1rm7433g" path="res://addons/dialogue_manager/nodes/actionable/dialogue_actionable_2d.gd" id="2_cdhrx"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_g4v7s"]

@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://dkxfvb833y2ab"]
 
-[ext_resource type="TileSet" uid="uid://dkad5jcynqfwa" path="res://escada.tres" id="1_u8q02"]
+[ext_resource type="TileSet" uid="uid://dkad5jcynqfwa" path="res://tilesets/escada.tres" id="1_u8q02"]
 [ext_resource type="PackedScene" uid="uid://bb6xp3stv8rq7" path="res://levels/tete 2/tile_map_layer.tscn" id="1_yu01l"]
 [ext_resource type="PackedScene" uid="uid://skhrvo1fnfjw" path="res://levels/tete 2/tile_map_layer_2.tscn" id="2_u8q02"]
 [ext_resource type="PackedScene" uid="uid://c36m3v2n6k081" path="res://levels/tete 2/tile_map_layer_3.tscn" id="3_yd657"]

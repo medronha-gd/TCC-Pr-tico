@@ -1,16 +1,16 @@
 [gd_scene format=4 uid="uid://bip32v00mxtce"]
 
-[ext_resource type="TileSet" uid="uid://byn8p4amyi88q" path="res://new_tile_set.tres" id="1_krpwk"]
-[ext_resource type="TileSet" uid="uid://dkad5jcynqfwa" path="res://escada.tres" id="1_xwhnu"]
+[ext_resource type="TileSet" uid="uid://byn8p4amyi88q" path="res://tilesets/placeholder.tres" id="1_krpwk"]
+[ext_resource type="TileSet" uid="uid://dkad5jcynqfwa" path="res://tilesets/escada.tres" id="1_xwhnu"]
 [ext_resource type="PackedScene" uid="uid://bb6xp3stv8rq7" path="res://levels/tete 2/tile_map_layer.tscn" id="2_4urmm"]
 [ext_resource type="PackedScene" uid="uid://skhrvo1fnfjw" path="res://levels/tete 2/tile_map_layer_2.tscn" id="3_w414s"]
 [ext_resource type="PackedScene" uid="uid://c36m3v2n6k081" path="res://levels/tete 2/tile_map_layer_3.tscn" id="4_v70j3"]
 [ext_resource type="PackedScene" uid="uid://3k8sr6kw142k" path="res://player/player.tscn" id="5_4fhto"]
-[ext_resource type="Texture2D" uid="uid://b5ld7gjetq4vu" path="res://levels/tete 2/lenhador1.png" id="7_l3ox3"]
-[ext_resource type="Texture2D" uid="uid://iti2k53uxtpt" path="res://levels/tete 2/carpinteira.png" id="8_jn4pe"]
-[ext_resource type="Texture2D" uid="uid://x70igfgbyxni" path="res://levels/tete 2/duquesa.png" id="9_v7e2u"]
-[ext_resource type="Texture2D" uid="uid://cjvmkyfii66y7" path="res://levels/tete 2/jovem.png" id="10_q8lbw"]
-[ext_resource type="Texture2D" uid="uid://dk4ir6yt1s2ri" path="res://levels/tete 2/pescador1.png" id="11_hka5r"]
+[ext_resource type="Texture2D" uid="uid://b5ld7gjetq4vu" path="res://characters/portraits/lenhador1.png" id="7_l3ox3"]
+[ext_resource type="Texture2D" uid="uid://iti2k53uxtpt" path="res://characters/portraits/carpinteira.png" id="8_jn4pe"]
+[ext_resource type="Texture2D" uid="uid://x70igfgbyxni" path="res://characters/portraits/duquesa.png" id="9_v7e2u"]
+[ext_resource type="Texture2D" uid="uid://cjvmkyfii66y7" path="res://characters/portraits/jovem.png" id="10_q8lbw"]
+[ext_resource type="Texture2D" uid="uid://dk4ir6yt1s2ri" path="res://characters/portraits/pescador1.png" id="11_hka5r"]
 
 [node name="Vila 2" type="Node2D" unique_id=1207695841]
 

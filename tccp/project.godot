@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="TCCP"
-run/main_scene="uid://c81rrgqsawk2o"
+run/main_scene="uid://bpr3huvxugg5y"
 config/features=PackedStringArray("4.7", "Forward Plus")
 run/max_fps=60
 boot_splash/bg_color=Color(0, 0, 0, 1)
@@ -61,6 +61,8 @@ folder_colors={
 "res://characters/": "red",
 "res://dialogues/": "purple",
 "res://gui/": "green",
+"res://levels/minas/": "orange",
+"res://levels/tete 2/": "gray",
 "res://player/": "blue"
 }
 

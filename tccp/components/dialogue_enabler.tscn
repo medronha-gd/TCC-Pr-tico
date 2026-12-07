@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cugsi4sxdwva6"]
+
+[ext_resource type="Script" uid="uid://d2glrikqu330d" path="res://components/dialogue_enabler.gd" id="1_ubbvs"]
+
+[node name="DialogueEnabler" type="Node" unique_id=285112440]
+script = ExtResource("1_ubbvs")
