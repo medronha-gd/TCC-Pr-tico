@@ -1,7 +1,7 @@
 ~ velho_lenhador
 
 
-if WorldState.current_state == WorldState.TimeState.ONE:
+if Global.estado_mundo == 1:
 	Velho Lenhador: Uma chuva dessas não é motivo para tanto alarde. Acho que não tem por que essa barragem estourar agora. Mas, ainda assim, meu neto saiu faz um tempo para trabalhar... Mesmo com essa chuva, acabo ficando um pouco preocupado, sabe?
 	
 	- Seu neto?

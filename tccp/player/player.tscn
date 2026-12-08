@@ -11,9 +11,11 @@
 [ext_resource type="Texture2D" uid="uid://b2s5qwb7be6tw" path="res://player/sprites/pulando_na_agua-Sheet.png" id="6_yllr7"]
 [ext_resource type="Script" uid="uid://bw7fngis5hdpp" path="res://player/talk_manager.gd" id="7_boad6"]
 [ext_resource type="Script" uid="uid://c8ajfb13hjgw4" path="res://player/ladder_manager.gd" id="8_rgyib"]
+[ext_resource type="Script" uid="uid://owmxocjlvtoe" path="res://player/door_detector.gd" id="12_ebec5"]
+[ext_resource type="PackedScene" uid="uid://bgghbq5pya3mw" path="res://gui/interaction_prompt.tscn" id="13_yllr7"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_onrkg"]
-radius = 5.0
+radius = 3.0
 height = 24.0
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_bjvpn"]
@@ -285,7 +287,10 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
 size = Vector2(42, 29)
 
-[node name="Player" type="CharacterBody2D" unique_id=764724378]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(12, 24)
+
+[node name="Player" type="CharacterBody2D" unique_id=764724378 groups=["Player"]]
 z_index = 1
 collision_layer = 2
 collision_mask = 37
@@ -360,6 +365,29 @@ metadata/_edit_lock_ = true
 visible = false
 position = Vector2(0, -0.5)
 shape = SubResource("RectangleShape2D_yf5fn")
+
+[node name="DoorDetector" type="Area2D" parent="." unique_id=1819075456 node_paths=PackedStringArray("interaction_prompt")]
+script = ExtResource("12_ebec5")
+interaction_prompt = NodePath("../InteractionPromptPosition/InteractionPrompt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DoorDetector" unique_id=1236611988]
+position = Vector2(0, 3)
+shape = SubResource("RectangleShape2D_g4v7s")
+debug_color = Color(0.33333334, 1, 0, 0)
+
+[node name="InteractionPromptPosition" type="Marker2D" parent="." unique_id=1513090808]
+position = Vector2(0, -23)
+
+[node name="InteractionPrompt" parent="InteractionPromptPosition" unique_id=1794631843 instance=ExtResource("13_yllr7")]
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
 
 [connection signal="body_entered" from="LadderManager" to="." method="_on_ladder_detector_body_entered"]
 [connection signal="body_exited" from="LadderManager" to="." method="_on_ladder_detector_body_exited"]

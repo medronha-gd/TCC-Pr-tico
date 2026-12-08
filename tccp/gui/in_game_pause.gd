@@ -1,9 +1,13 @@
-extends CanvasLayer
+class_name InGamePause extends CanvasLayer
 
+@export_category("Buttons")
 @export var resume: Button
 @export var quit: Button
 @export var restart: Button
 
+
+
+var pause_open: bool = false # Usado para esconder outros elementos da UI quando estiver pausado
 
 func _init() -> void:
 	self.hide()
@@ -42,9 +46,11 @@ func _unhandled_key_input(_event: InputEvent) -> void:
 				pause_game()
 
 func pause_game() -> void:
+	pause_open = true
 	get_tree().paused = true
 	self.show()
 	
 func resume_game() -> void:
+	pause_open = false
 	get_tree().paused = false
 	self.hide()

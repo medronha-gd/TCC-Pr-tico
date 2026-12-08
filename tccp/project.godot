@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="TCCP"
-run/main_scene="uid://c81rrgqsawk2o"
+run/main_scene="uid://3k8sr6kw142k"
 config/features=PackedStringArray("4.7", "Forward Plus")
 run/max_fps=60
 boot_splash/bg_color=Color(0, 0, 0, 1)
@@ -68,6 +68,11 @@ folder_colors={
 PushableObjects="Grupo dos objetos empurraveis"
 Retornos=""
 Player=""
+Portas="Usado para mostrar o input prompt das portas lol"
+
+[gui]
+
+theme/default_font_multichannel_signed_distance_field=true
 
 [input]
 
