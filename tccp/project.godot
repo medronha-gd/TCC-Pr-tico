@@ -60,6 +60,7 @@ folder_colors={
 "res://autoloads/": "yellow",
 "res://dialogues/": "purple",
 "res://gui/": "green",
+"res://levels/minas/": "green",
 "res://player/": "blue"
 }
 

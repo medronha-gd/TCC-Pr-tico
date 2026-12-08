@@ -9,11 +9,14 @@ class_name Minas extends Node2D
 @export var jovem_lenhador: Node2D
 @export var point: Marker2D
 
+
 var caixas_posicionadas: bool = false
+
 
 func _ready() -> void:
 	counter_manager.max_plataforms_replaced.connect(_on_max_reached)
 	_fire_flicker_tween()
+
 
 func _on_max_reached() -> void:
 	caixas_posicionadas = true

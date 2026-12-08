@@ -25,9 +25,19 @@
 [ext_resource type="Texture2D" uid="uid://dtaebvpjqj4yj" path="res://addons/Enviroment sprite sheets/bg_cave_blueish_32x32.png" id="19_nfhvo"]
 [ext_resource type="Texture2D" uid="uid://dkhx1e35x0oy5" path="res://addons/Enviroment sprite sheets/bg_cave_greenish_other.png" id="21_dctx7"]
 [ext_resource type="Texture2D" uid="uid://cpf8gsut2y3tc" path="res://addons/Enviroment sprite sheets/bg_cave_greenish_32x32.png" id="23_6n1fv"]
+[ext_resource type="Texture2D" uid="uid://01kgiwl2f0dm" path="res://addons/pixel_art_lantern_pack/Chain - Bronze.png" id="24_rrrbv"]
 [ext_resource type="Texture2D" uid="uid://butvm37q68l1q" path="res://addons/kenny_light_masks/circle_a.png" id="26_hds4a"]
 [ext_resource type="PackedScene" uid="uid://o8k073hct35n" path="res://Scripts/porta.tscn" id="27_lypnc"]
 [ext_resource type="Script" uid="uid://gwdpsawj4qr1" path="res://Scripts/Porta.gd" id="28_dctx7"]
+[ext_resource type="Texture2D" uid="uid://d3ykmolqoul76" path="res://addons/pixel_art_lantern_pack/Lantern 7 Small - Bronze and Orange.png" id="29_pkslb"]
+[ext_resource type="Texture2D" uid="uid://dyfbm7dcxa4g2" path="res://addons/kenny_light_masks/shape_b.png" id="30_ed7i5"]
+[ext_resource type="Shader" uid="uid://bupu3g34itgdj" path="res://levels/minas/minas.gdshader" id="32_rrrbv"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_g4v7s"]
+shader = ExtResource("32_rrrbv")
+shader_parameter/outerRadius = 1.54400007334
+shader_parameter/MainAlpha = 0.8110000385225
+shader_parameter/vignette_color = Color(0, 0, 0, 1)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
 size = Vector2(220, 20)
@@ -484,11 +494,253 @@ animations = [{
 "speed": 7.0
 }]
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_5v3ct"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(80, 0, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j2jfy"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(100, 0, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_01wva"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(120, 0, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wln11"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(0, 34, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r7bq3"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(20, 34, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0gi3n"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(40, 34, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r1vc6"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(60, 34, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lnx3y"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(80, 34, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2cgpw"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(100, 34, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uynpf"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(120, 34, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_on1bk"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(0, 68, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8gv2y"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(20, 68, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vgber"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(40, 68, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qqcd2"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(60, 68, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cb06m"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(80, 68, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g3lp6"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(100, 68, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_76mts"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(120, 68, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xgltn"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(0, 102, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_41vbs"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(20, 102, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q5kip"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(40, 102, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4b3d8"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(60, 102, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ckdh4"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(80, 102, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r282d"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(100, 102, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dssy2"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(120, 102, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nc2g7"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(0, 136, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m4qlk"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(20, 136, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dqidv"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(40, 136, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ttx0i"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(60, 136, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7r51m"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(80, 136, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k1lbt"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(100, 136, 20, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f14la"]
+atlas = ExtResource("29_pkslb")
+region = Rect2(120, 136, 20, 34)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_57qmd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5v3ct")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j2jfy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_01wva")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wln11")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r7bq3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0gi3n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r1vc6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lnx3y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2cgpw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uynpf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_on1bk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8gv2y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vgber")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qqcd2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cb06m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g3lp6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_76mts")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xgltn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_41vbs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q5kip")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4b3d8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ckdh4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r282d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dssy2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nc2g7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m4qlk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dqidv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ttx0i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7r51m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k1lbt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f14la")
+}],
+"loop": 1,
+"name": &"lampada_anim",
+"speed": 10.0
+}]
+
 [node name="Minas" type="Node2D" unique_id=1921150628 node_paths=PackedStringArray("fogo_light", "counter_manager", "jovem_lenhador")]
 script = ExtResource("1_1pyqu")
-fogo_light = NodePath("FogoAnimado/FogoLight")
+fogo_light = NodePath("PropsAnimados/FogoAnimado/FogoLight")
 counter_manager = NodePath("CounterManager")
 jovem_lenhador = NodePath("JovemLenhador")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2063591282]
+
+[node name="ShaderRect" type="ColorRect" parent="CanvasLayer" unique_id=1111752133]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_g4v7s")
+propagate_maximum_size = true
+clip_contents = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+metadata/_edit_use_anchors_ = true
 metadata/_edit_lock_ = true
 
 [node name="Player" parent="." unique_id=764724378 instance=ExtResource("2_24hua")]
@@ -569,8 +821,7 @@ position = Vector2(-613, 230)
 
 [node name="CounterManager" parent="." unique_id=2023372081 instance=ExtResource("8_6k5vo")]
 
-[node name="TileSets" type="Node2D" parent="." unique_id=85905200]
-metadata/_edit_lock_ = true
+[node name="TileSets" type="Node" parent="." unique_id=1367511978]
 
 [node name="Col" type="TileMapLayer" parent="TileSets" unique_id=1651539584]
 z_index = 1
@@ -625,7 +876,19 @@ z_index = -1
 tile_map_data = PackedByteArray("AAANAAAAAQABAAEAAAAMAAAAAQAAAAEAAAANAAMAAQAAAAMAADANAAIAAQAAAAAAAAAMAAMAAQAAAAAAAAABAAAAAQAAAAEAAFACAAAAAQAAAAAAAFD1////AQAAAAAAAAD+/wAAAQABAAAAAAD+////AQAAAAAAAAAHAP3/AQAAAAEAAAAHAPz/AQAAAAAAAAAdAPT/AgABAAEAAAAcAPT/AgAAAAEAAAAdAPX/AgABAAMAABDx//7/AgAAAAAAABD+/wYAAQAAAAAAAAA=")
 tile_set = SubResource("TileSet_p1u0y")
 
-[node name="AguaAnimada" type="AnimatedSprite2D" parent="." unique_id=1274470452]
+[node name="DirectionalLight2D" type="DirectionalLight2D" parent="." unique_id=1277071812]
+color = Color(1, 0, 1, 1)
+energy = 0.45
+max_distance = 796.0
+
+[node name="Porta" parent="." unique_id=1148760691 instance=ExtResource("27_lypnc")]
+position = Vector2(-425, -47)
+script = ExtResource("28_dctx7")
+tipo_porta = "Sair"
+
+[node name="PropsAnimados" type="Node" parent="." unique_id=97636397]
+
+[node name="AguaAnimada" type="AnimatedSprite2D" parent="PropsAnimados" unique_id=1274470452]
 position = Vector2(-167, 244.94672)
 scale = Vector2(1.8856168, 1.3816622)
 sprite_frames = SubResource("SpriteFrames_g4v7s")
@@ -633,15 +896,15 @@ animation = &"agua_anim"
 autoplay = "agua_anim"
 frame_progress = 0.41589823
 
-[node name="AguaAnimada2" type="AnimatedSprite2D" parent="." unique_id=1114236532]
-position = Vector2(-391, 245)
+[node name="AguaAnimada2" type="AnimatedSprite2D" parent="PropsAnimados" unique_id=1114236532]
+position = Vector2(-391, 244.894)
 scale = Vector2(1.8856168, 1.3883233)
 sprite_frames = SubResource("SpriteFrames_g4v7s")
 animation = &"agua_anim"
 autoplay = "agua_anim"
 frame_progress = 0.1441044
 
-[node name="AguaAnimada3" type="AnimatedSprite2D" parent="." unique_id=456909419]
+[node name="AguaAnimada3" type="AnimatedSprite2D" parent="PropsAnimados" unique_id=456909419]
 position = Vector2(185.00002, 148.94672)
 scale = Vector2(1.8856168, 1.3816609)
 sprite_frames = SubResource("SpriteFrames_g4v7s")
@@ -649,27 +912,37 @@ animation = &"agua_anim"
 autoplay = "agua_anim"
 frame_progress = 0.1441044
 
-[node name="FogoAnimado" type="AnimatedSprite2D" parent="." unique_id=1060308017]
+[node name="FogoAnimado" type="AnimatedSprite2D" parent="PropsAnimados" unique_id=1060308017]
 z_index = -1
 position = Vector2(-647, 234)
 sprite_frames = SubResource("SpriteFrames_yf5fn")
 animation = &"fogo_anim"
 autoplay = "fogo_anim"
-frame_progress = 0.057904042
+frame_progress = 0.43841156
 
-[node name="FogoLight" type="PointLight2D" parent="FogoAnimado" unique_id=686345046]
+[node name="FogoLight" type="PointLight2D" parent="PropsAnimados/FogoAnimado" unique_id=686345046]
 scale = Vector2(0.078124925, 0.07421876)
 color = Color(1, 1, 0.3372549, 1)
 shadow_enabled = true
 texture = ExtResource("26_hds4a")
 texture_scale = 2.0
 
-[node name="DirectionalLight2D" type="DirectionalLight2D" parent="." unique_id=1277071812]
-color = Color(1, 0, 1, 1)
-energy = 0.34
-max_distance = 796.0
+[node name="LampadaAnimada" type="AnimatedSprite2D" parent="PropsAnimados" unique_id=707659818]
+z_index = -1
+position = Vector2(218, -167)
+scale = Vector2(0.3, 0.3)
+sprite_frames = SubResource("SpriteFrames_57qmd")
+animation = &"lampada_anim"
+autoplay = "lampada_anim"
+frame_progress = 0.49723968
 
-[node name="Porta" parent="." unique_id=1148760691 instance=ExtResource("27_lypnc")]
-position = Vector2(-425, -54)
-script = ExtResource("28_dctx7")
-tipo_porta = "Sair"
+[node name="LampadaLight" type="PointLight2D" parent="PropsAnimados/LampadaAnimada" unique_id=1896405529]
+color = Color(1, 1, 0.26666668, 1)
+shadow_enabled = true
+texture = ExtResource("30_ed7i5")
+texture_scale = 3.14
+
+[node name="Corrente" type="Sprite2D" parent="PropsAnimados/LampadaAnimada" unique_id=729306428]
+z_index = -1
+position = Vector2(0, -43.333313)
+texture = ExtResource("24_rrrbv")

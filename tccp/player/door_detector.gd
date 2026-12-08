@@ -13,7 +13,7 @@ func _on_area_entered(area: Area2D) -> void:
 		return
 		
 	if area.is_in_group("Portas"):
-		interaction_prompt.show_text()
+		interaction_prompt.set_text_visibility(true)
 
 
 func _on_area_exited(area: Area2D) -> void:
@@ -21,4 +21,4 @@ func _on_area_exited(area: Area2D) -> void:
 		return
 	
 	if area.is_in_group("Portas"):
-		pass
+		interaction_prompt.set_text_visibility(false)

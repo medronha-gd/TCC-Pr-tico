@@ -355,10 +355,11 @@ metadata/_edit_lock_ = true
 visible = false
 shape = SubResource("CapsuleShape2D_onrkg")
 
-[node name="TalkManager" type="Area2D" parent="." unique_id=162038952]
+[node name="TalkManager" type="Area2D" parent="." unique_id=162038952 node_paths=PackedStringArray("interaction_prompt")]
 collision_layer = 0
 collision_mask = 16
 script = ExtResource("7_boad6")
+interaction_prompt = NodePath("../InteractionPromptPosition/InteractionPrompt")
 metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="TalkManager" unique_id=472984378]
@@ -367,6 +368,8 @@ position = Vector2(0, -0.5)
 shape = SubResource("RectangleShape2D_yf5fn")
 
 [node name="DoorDetector" type="Area2D" parent="." unique_id=1819075456 node_paths=PackedStringArray("interaction_prompt")]
+collision_layer = 0
+collision_mask = 16
 script = ExtResource("12_ebec5")
 interaction_prompt = NodePath("../InteractionPromptPosition/InteractionPrompt")
 
@@ -379,7 +382,6 @@ debug_color = Color(0.33333334, 1, 0, 0)
 position = Vector2(0, -23)
 
 [node name="InteractionPrompt" parent="InteractionPromptPosition" unique_id=1794631843 instance=ExtResource("13_yllr7")]
-anchors_preset = 15
 anchor_left = 0.0
 anchor_top = 0.0
 anchor_right = 1.0

@@ -3,6 +3,18 @@
 [ext_resource type="Texture2D" uid="uid://ngwsy8yoqei2" path="res://addons/Enviroment sprite sheets/cave_tileset.png" id="1_ri0de"]
 [ext_resource type="Texture2D" uid="uid://dvtjnhsmlwm21" path="res://addons/Enviroment sprite sheets/cave_inner_dark.png" id="2_h4sij"]
 
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_ri0de"]
+polygon = PackedVector2Array(-6.497634, -8, 8, -8, 8, 5.888482, -0.6091533, 5.786957, -6.497634, 3.6549187)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_h4sij"]
+polygon = PackedVector2Array(8, -8, -8, -8, -8, 5.786956, 8, 5.6854305)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_std2v"]
+polygon = PackedVector2Array(8, -8, -8, -8, -8, 5.786956, 8, 5.6854305)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_2hn2g"]
+polygon = PackedVector2Array(6.497634, -8, -8, -8, -8, 5.888482, 0.6091533, 5.786957, 6.497634, 3.6549187)
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xxxe3"]
 texture = ExtResource("1_ri0de")
 0:0/0 = 0
@@ -146,12 +158,16 @@ texture = ExtResource("1_ri0de")
 2:13/0 = 0
 3:13/0 = 0
 4:13/0 = 0
+4:13/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_ri0de")
 4:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, -8, 8, 2.877739, -8, 2.877739, -8, -8)
 5:13/0 = 0
+5:13/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_h4sij")
 5:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, -8, 8, 2.877739, -8, 2.877739, -8, -8)
 6:13/0 = 0
+6:13/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_std2v")
 6:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, -8, 8, 2.877739, -8, 2.877739, -8, -8)
 7:13/0 = 0
+7:13/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_2hn2g")
 7:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, -8, 8, 2.877739, -8, 2.877739, -8, -8)
 0:14/0 = 0
 1:14/0 = 0
@@ -163,6 +179,7 @@ texture = ExtResource("2_h4sij")
 0:0/0 = 0
 
 [resource]
+occlusion_layer_0/light_mask = 1
 physics_layer_0/collision_layer = 1
 physics_layer_0/collision_mask = 6
 sources/0 = SubResource("TileSetAtlasSource_xxxe3")
