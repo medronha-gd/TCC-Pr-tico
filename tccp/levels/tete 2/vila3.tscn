@@ -1,16 +1,14 @@
 [gd_scene format=4 uid="uid://bip32v00mxtce"]
 
-[ext_resource type="TileSet" uid="uid://byn8p4amyi88q" path="res://tilesets/placeholder.tres" id="1_krpwk"]
-[ext_resource type="TileSet" uid="uid://dkad5jcynqfwa" path="res://tilesets/escada.tres" id="1_xwhnu"]
+[ext_resource type="TileSet" uid="uid://byn8p4amyi88q" path="res://new_tile_set.tres" id="1_krpwk"]
+[ext_resource type="TileSet" uid="uid://dkad5jcynqfwa" path="res://escada.tres" id="1_xwhnu"]
 [ext_resource type="PackedScene" uid="uid://bb6xp3stv8rq7" path="res://levels/tete 2/tile_map_layer.tscn" id="2_4urmm"]
 [ext_resource type="PackedScene" uid="uid://skhrvo1fnfjw" path="res://levels/tete 2/tile_map_layer_2.tscn" id="3_w414s"]
 [ext_resource type="PackedScene" uid="uid://c36m3v2n6k081" path="res://levels/tete 2/tile_map_layer_3.tscn" id="4_v70j3"]
 [ext_resource type="PackedScene" uid="uid://3k8sr6kw142k" path="res://player/player.tscn" id="5_4fhto"]
-[ext_resource type="Texture2D" uid="uid://b5ld7gjetq4vu" path="res://characters/portraits/lenhador1.png" id="7_l3ox3"]
-[ext_resource type="Texture2D" uid="uid://iti2k53uxtpt" path="res://characters/portraits/carpinteira.png" id="8_jn4pe"]
-[ext_resource type="Texture2D" uid="uid://x70igfgbyxni" path="res://characters/portraits/duquesa.png" id="9_v7e2u"]
-[ext_resource type="Texture2D" uid="uid://cjvmkyfii66y7" path="res://characters/portraits/jovem.png" id="10_q8lbw"]
-[ext_resource type="Texture2D" uid="uid://dk4ir6yt1s2ri" path="res://characters/portraits/pescador1.png" id="11_hka5r"]
+[ext_resource type="Script" uid="uid://intv0rq2amyu" path="res://Scripts/Retorno.gd" id="7_l3ox3"]
+[ext_resource type="PackedScene" uid="uid://o8k073hct35n" path="res://Scripts/porta.tscn" id="8_xnyd4"]
+[ext_resource type="Script" uid="uid://gwdpsawj4qr1" path="res://Scripts/Porta.gd" id="9_nj3dh"]
 
 [node name="Vila 2" type="Node2D" unique_id=1207695841]
 
@@ -37,35 +35,71 @@ tile_map_data = PackedByteArray("AAAZAAoAAAASAAUAAAAXAAoAAAARAAUAAAAWAAoAAAARAAU
 [node name="TileMapLayer3" parent="." unique_id=122912258 instance=ExtResource("4_v70j3")]
 tile_map_data = PackedByteArray("AAALAA0AAAALAAQAAAALAA4AAAAIAAEAAAAqAAwAAAAOAAsAAAAWABIAAAAJAAEAAAAYABIAAAAHAAEAAAA=")
 
-[node name="Player" parent="." unique_id=764724378 instance=ExtResource("5_4fhto")]
+[node name="Player" parent="." unique_id=764724378 groups=["Player"] instance=ExtResource("5_4fhto")]
 position = Vector2(369, 146)
 
-[node name="Lenhador1" type="Sprite2D" parent="." unique_id=798440497]
-position = Vector2(295.00003, 248)
-scale = Vector2(0.135, 0.135)
-texture = ExtResource("7_l3ox3")
+[node name="Portas" type="Node" parent="." unique_id=1837999209]
 
-[node name="Lenhador2" type="Sprite2D" parent="." unique_id=1009509004]
-position = Vector2(326, 144)
-scale = Vector2(0.25, 0.25)
-texture = ExtResource("7_l3ox3")
+[node name="Marcadores" type="Node" parent="Portas" unique_id=2118700562]
 
-[node name="Carpinteira" type="Sprite2D" parent="." unique_id=517613937]
-position = Vector2(269, 145)
-scale = Vector2(0.25, 0.25)
-texture = ExtResource("8_jn4pe")
+[node name="Lenhador1" type="Marker2D" parent="Portas/Marcadores" unique_id=464183159 groups=["Retornos"]]
+position = Vector2(151, 211)
+script = ExtResource("7_l3ox3")
+identificador = "Lenhador1"
 
-[node name="Duquesa" type="Sprite2D" parent="." unique_id=2144638252]
-position = Vector2(248, 144)
-scale = Vector2(0.25, 0.25)
-texture = ExtResource("9_v7e2u")
+[node name="Lenhador2" type="Marker2D" parent="Portas/Marcadores" unique_id=1081820291 groups=["Retornos"]]
+position = Vector2(185, 146)
+script = ExtResource("7_l3ox3")
+identificador = "Lenhador2"
 
-[node name="Jovem" type="Sprite2D" parent="." unique_id=1868625483]
-position = Vector2(349, 145)
-scale = Vector2(0.25, 0.25)
-texture = ExtResource("10_q8lbw")
+[node name="Duquesa" type="Marker2D" parent="Portas/Marcadores" unique_id=1408118719 groups=["Retornos"]]
+position = Vector2(312, 145)
+script = ExtResource("7_l3ox3")
+identificador = "Duquesa"
 
-[node name="Pescador1" type="Sprite2D" parent="." unique_id=1681478705]
-position = Vector2(289, 145)
-scale = Vector2(0.25, 0.25)
-texture = ExtResource("11_hka5r")
+[node name="Carpinteira" type="Marker2D" parent="Portas/Marcadores" unique_id=40403627 groups=["Retornos"]]
+position = Vector2(279, 243)
+script = ExtResource("7_l3ox3")
+identificador = "Carpinteira"
+
+[node name="Pescador" type="Marker2D" parent="Portas/Marcadores" unique_id=1929450106 groups=["Retornos"]]
+position = Vector2(327, 66)
+script = ExtResource("7_l3ox3")
+identificador = "Pescador"
+
+[node name="Mina2" type="Marker2D" parent="Portas/Marcadores" unique_id=107749438 groups=["Retornos"]]
+position = Vector2(11, 108)
+script = ExtResource("7_l3ox3")
+
+[node name="Porta" parent="Portas" unique_id=1148760691 instance=ExtResource("8_xnyd4")]
+position = Vector2(328, 64)
+script = ExtResource("9_nj3dh")
+identificador = "Pescador"
+cena_destino = "uid://bdjdrr06y1kxl"
+
+[node name="Porta2" parent="Portas" unique_id=654057407 instance=ExtResource("8_xnyd4")]
+position = Vector2(312, 144)
+script = ExtResource("9_nj3dh")
+identificador = "Duquesa"
+
+[node name="Porta3" parent="Portas" unique_id=462363695 instance=ExtResource("8_xnyd4")]
+position = Vector2(280, 240)
+script = ExtResource("9_nj3dh")
+identificador = "Carpinteira"
+cena_destino = "uid://di7hhwrdbdbp1"
+
+[node name="Porta4" parent="Portas" unique_id=571598458 instance=ExtResource("8_xnyd4")]
+position = Vector2(151, 208)
+script = ExtResource("9_nj3dh")
+identificador = "Lenhador1"
+cena_destino = "uid://v66tmnp3ouc2"
+
+[node name="Porta5" parent="Portas" unique_id=465196690 instance=ExtResource("8_xnyd4")]
+position = Vector2(184, 144)
+script = ExtResource("9_nj3dh")
+identificador = "Lenhador2"
+cena_destino = "uid://v66tmnp3ouc2"
+
+[node name="Porta6" parent="Portas" unique_id=1004666218 instance=ExtResource("8_xnyd4")]
+position = Vector2(7, 112)
+script = ExtResource("9_nj3dh")

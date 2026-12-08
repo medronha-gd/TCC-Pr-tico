@@ -1,7 +1,11 @@
 [gd_scene format=4 uid="uid://di7hhwrdbdbp1"]
 
-[ext_resource type="TileSet" uid="uid://byn8p4amyi88q" path="res://tilesets/placeholder.tres" id="1_ngpre"]
-[ext_resource type="TileSet" uid="uid://dkad5jcynqfwa" path="res://tilesets/escada.tres" id="2_si7eg"]
+[ext_resource type="TileSet" uid="uid://byn8p4amyi88q" path="res://new_tile_set.tres" id="1_ngpre"]
+[ext_resource type="TileSet" uid="uid://dkad5jcynqfwa" path="res://escada.tres" id="2_si7eg"]
+[ext_resource type="Script" uid="uid://intv0rq2amyu" path="res://Scripts/Retorno.gd" id="3_x7xqu"]
+[ext_resource type="PackedScene" uid="uid://3k8sr6kw142k" path="res://player/player.tscn" id="4_4df8k"]
+[ext_resource type="PackedScene" uid="uid://o8k073hct35n" path="res://Scripts/porta.tscn" id="5_4c0qk"]
+[ext_resource type="Script" uid="uid://gwdpsawj4qr1" path="res://Scripts/Porta.gd" id="6_epldg"]
 
 [node name="casa Carpinteira" type="Node2D" unique_id=304359725]
 
@@ -17,3 +21,21 @@ tile_set = ExtResource("2_si7eg")
 [node name="TileMapLayer2" type="TileMapLayer" parent="." unique_id=1589679471]
 tile_map_data = PackedByteArray("AAAJAP//AAARABEAAAAJAP7/AAARABEAAAAJAP3/AAARABEAAAAJAPz/AAARABEAAAAJAPv/AAARABEAAAAAAPv/AAARABEAAAAAAPz/AAARABEAAAAAAP3/AAARABEAAAAAAP7/AAARABEAAAAAAP//AAARABEAAAAIAPz/AAASAAUAAAAHAPz/AAARAAUAAAAGAPz/AAARAAUAAAA=")
 tile_set = ExtResource("1_ngpre")
+
+[node name="Player" parent="." unique_id=764724378 groups=["Player"] instance=ExtResource("4_4df8k")]
+position = Vector2(40, -18)
+
+[node name="Portas" type="Node" parent="." unique_id=1693548329]
+
+[node name="Marcadores" type="Node" parent="Portas" unique_id=1750221323]
+
+[node name="Carpinteira" type="Marker2D" parent="Portas/Marcadores" unique_id=1530788465 groups=["Retornos"]]
+position = Vector2(40, -14)
+script = ExtResource("3_x7xqu")
+identificador = "Carpinteira"
+
+[node name="Porta" parent="Portas" unique_id=1148760691 instance=ExtResource("5_4c0qk")]
+position = Vector2(40, -16)
+script = ExtResource("6_epldg")
+identificador = "Carpinteira"
+tipo_porta = "Sair"

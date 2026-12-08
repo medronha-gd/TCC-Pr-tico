@@ -1,7 +1,11 @@
 [gd_scene format=4 uid="uid://bdjdrr06y1kxl"]
 
-[ext_resource type="TileSet" uid="uid://byn8p4amyi88q" path="res://tilesets/placeholder.tres" id="1_8uy4d"]
-[ext_resource type="TileSet" uid="uid://dkad5jcynqfwa" path="res://tilesets/escada.tres" id="2_u3dul"]
+[ext_resource type="TileSet" uid="uid://byn8p4amyi88q" path="res://new_tile_set.tres" id="1_8uy4d"]
+[ext_resource type="TileSet" uid="uid://dkad5jcynqfwa" path="res://escada.tres" id="2_u3dul"]
+[ext_resource type="Script" uid="uid://intv0rq2amyu" path="res://Scripts/Retorno.gd" id="3_2rkxs"]
+[ext_resource type="PackedScene" uid="uid://3k8sr6kw142k" path="res://player/player.tscn" id="4_68at1"]
+[ext_resource type="PackedScene" uid="uid://o8k073hct35n" path="res://Scripts/porta.tscn" id="5_al2w0"]
+[ext_resource type="Script" uid="uid://gwdpsawj4qr1" path="res://Scripts/Porta.gd" id="6_y3us8"]
 
 [node name="casa pescador" type="Node2D" unique_id=1426531136]
 
@@ -22,3 +26,21 @@ tile_set = ExtResource("1_8uy4d")
 [node name="TileMapLayer3" type="TileMapLayer" parent="." unique_id=1484426435]
 tile_map_data = PackedByteArray("AAAHAPz/AAARAAUAAAAGAPz/AAARAAUAAAAFAPz/AAARAAUAAAAEAPz/AAARAAUAAAADAPz/AAARAAUAAAACAPz/AAARAAUAAAABAPz/AAARAAUAAAADAPv/AAADABIAAAABAPv/AAADABIAAAABAPr/AAADABIAAAACAPv/AAADABIAAAAEAPv/AAADABIAAAAEAPr/AAADABIAAAAFAPv/AAADABIAAAA=")
 tile_set = ExtResource("1_8uy4d")
+
+[node name="Player" parent="." unique_id=764724378 groups=["Player"] instance=ExtResource("4_68at1")]
+position = Vector2(26, -18)
+
+[node name="Portas" type="Node" parent="." unique_id=92824556]
+
+[node name="Marcadores" type="Node" parent="Portas" unique_id=1854231599]
+
+[node name="Pescador" type="Marker2D" parent="Portas/Marcadores" unique_id=1898322389 groups=["Retornos"]]
+position = Vector2(24, -15)
+script = ExtResource("3_2rkxs")
+identificador = "Pescador"
+
+[node name="Porta" parent="Portas" unique_id=1148760691 instance=ExtResource("5_al2w0")]
+position = Vector2(24, -16)
+script = ExtResource("6_y3us8")
+identificador = "Pescador"
+tipo_porta = "Sair"

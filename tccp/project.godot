@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="TCCP"
-run/main_scene="uid://bpr3huvxugg5y"
+run/main_scene="uid://c81rrgqsawk2o"
 config/features=PackedStringArray("4.7", "Forward Plus")
 run/max_fps=60
 boot_splash/bg_color=Color(0, 0, 0, 1)
@@ -23,7 +23,7 @@ SignalBus="*uid://868i16j2hggt"
 DialogueManager="*uid://c3rodes2l3gxb"
 Flags="*uid://bxs7w08uekpjl"
 Fader="*uid://ckwvcxwjtnuy5"
-WorldState="*uid://c05465ye1jvvj"
+Global="*uid://dlx467ntnf4hx"
 
 [dialogic]
 
@@ -58,17 +58,16 @@ enabled=PackedStringArray("res://addons/dialogue_manager/plugin.cfg")
 folder_colors={
 "res://addons/": "gray",
 "res://autoloads/": "yellow",
-"res://characters/": "red",
 "res://dialogues/": "purple",
 "res://gui/": "green",
-"res://levels/minas/": "orange",
-"res://levels/tete 2/": "gray",
 "res://player/": "blue"
 }
 
 [global_group]
 
-PathMakers="Grupo dos path makers"
+PushableObjects="Grupo dos objetos empurraveis"
+Retornos=""
+Player=""
 
 [input]
 
