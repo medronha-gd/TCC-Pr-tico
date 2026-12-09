@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://dn1vtiae2msru" path="res://entities/path_maker.tscn" id="6_1q58l"]
 [ext_resource type="PackedScene" uid="uid://chdhp5nwsdf2b" path="res://characters/jovem_lenhador.tscn" id="7_wwy6m"]
 [ext_resource type="PackedScene" uid="uid://c5evp8r3ij1uo" path="res://entities/counter_manager.tscn" id="8_6k5vo"]
+[ext_resource type="Script" uid="uid://di4k2rlcg88p" path="res://levels/minas/lenhador_controle.gd" id="9_i0cb4"]
 [ext_resource type="TileSet" uid="uid://2xvm3yqemh5x" path="res://tilesets/tile_set_minas.tres" id="9_leabk"]
 [ext_resource type="TileSet" uid="uid://cx4uuy47raov1" path="res://tilesets/tile_set_escadas.tres" id="10_n6wvs"]
 [ext_resource type="TileSet" uid="uid://byn8p4amyi88q" path="res://tilesets/placeholder.tres" id="11_24hua"]
@@ -832,6 +833,9 @@ shape = SubResource("RectangleShape2D_57qmd")
 
 [node name="JovemLenhador" parent="." unique_id=743794769 instance=ExtResource("7_wwy6m")]
 position = Vector2(-613, 230)
+
+[node name="Lenhador controle" type="Node" parent="." unique_id=1229630583]
+script = ExtResource("9_i0cb4")
 
 [node name="CounterManager" parent="." unique_id=2023372081 instance=ExtResource("8_6k5vo")]
 
