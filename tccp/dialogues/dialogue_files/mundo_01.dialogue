@@ -12,6 +12,7 @@ else:
 	Velho Lenhador: Meu neto ainda não voltou... E você tinha razão, essa chuva está anormal mesmo. Há pouco, ouvi um estrondo tão forte que me deixou bastante assustado. Começo a achar que talvez fosse melhor evacuarmos, mas não posso ir embora sem ele. Você poderia procurá-lo para mim? Eu até iria atrás dele, mas...
 	
 	- Você: Por que você não pode buscá-lo?
+		$> Global.addchuva()
 	
 		Ah, meu corpo já não é mais o mesmo... Faz algum tempo que venho sofrendo com umas dores que me impedem de fazer muita coisa. Antes eu conseguia trabalhar o dia inteiro sem reclamar, mas agora mal consigo sair de casa. Não queria que meu neto tivesse que se preocupar tanto comigo.
 
@@ -84,13 +85,10 @@ else:
 if Flags.salvou_neto_caverna == false:
 	Jovem Lenhador: Ah! Tu veio me procurar? Eu estou bem, mas a água acabou tomando o caminho de volta. Tentei atravessar, mas não quero arriscar apagar minha tocha ou perder os fungos que encontrei. Preciso levar isso pra casa... Já tentei encontrar outro jeito de sair, mas não consegui. Acho que vou precisar da tua ajuda.
 
-	$> Flags.salvou_neto_caverna = true
-	$> Fader._fade_in_out()
-
 
 else:
 	Jovem Lenhador: Obrigado por me ajudar... Pelo menos consegui guardar os fungos que encontrei. São para preparar um remédio que talvez ajude meu avô com as dores.  Eu queria muito poder fazer alguma coisa por ele.
-
+	
 
 
 => END

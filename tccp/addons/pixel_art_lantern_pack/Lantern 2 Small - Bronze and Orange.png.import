@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c6qbx7ub2tgqe"
-path="res://.godot/imported/BG Image.png-f3e3ac3bca7875f6834dd91a19615cf6.ctex"
+uid="uid://q5pi5rk6ja6x"
+path="res://.godot/imported/Lantern 2 Small - Bronze and Orange.png-2c7efa42bf2dcbca0c3d5c02b41effa4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://BG Image.png"
-dest_files=["res://.godot/imported/BG Image.png-f3e3ac3bca7875f6834dd91a19615cf6.ctex"]
+source_file="res://addons/pixel_art_lantern_pack/Lantern 2 Small - Bronze and Orange.png"
+dest_files=["res://.godot/imported/Lantern 2 Small - Bronze and Orange.png-2c7efa42bf2dcbca0c3d5c02b41effa4.ctex"]
 
 [params]
 

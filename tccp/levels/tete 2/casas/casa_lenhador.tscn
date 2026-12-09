@@ -1,28 +1,35 @@
 [gd_scene format=4 uid="uid://v66tmnp3ouc2"]
 
-[ext_resource type="TileSet" uid="uid://byn8p4amyi88q" path="res://new_tile_set.tres" id="1_wj8jd"]
-[ext_resource type="TileSet" uid="uid://dkad5jcynqfwa" path="res://escada.tres" id="2_ebmcc"]
-[ext_resource type="Script" uid="uid://intv0rq2amyu" path="res://Scripts/Retorno.gd" id="3_ebmcc"]
-[ext_resource type="PackedScene" uid="uid://3k8sr6kw142k" path="res://player/player.tscn" id="4_wss4k"]
-[ext_resource type="PackedScene" uid="uid://o8k073hct35n" path="res://Scripts/porta.tscn" id="5_h7nfg"]
-[ext_resource type="Script" uid="uid://gwdpsawj4qr1" path="res://Scripts/Porta.gd" id="6_q2qij"]
+[ext_resource type="TileSet" uid="uid://byn8p4amyi88q" path="res://tilesets/placeholder.tres" id="1_i6hak"]
+[ext_resource type="TileSet" uid="uid://dkad5jcynqfwa" path="res://tilesets/escada.tres" id="2_j2e6a"]
+[ext_resource type="PackedScene" uid="uid://3k8sr6kw142k" path="res://player/player.tscn" id="3_tubkb"]
+[ext_resource type="Script" uid="uid://intv0rq2amyu" path="res://Scripts/Retorno.gd" id="4_nw0m0"]
+[ext_resource type="PackedScene" uid="uid://o8k073hct35n" path="res://Scripts/porta.tscn" id="5_3upn7"]
+[ext_resource type="Script" uid="uid://gwdpsawj4qr1" path="res://Scripts/Porta.gd" id="6_i1tow"]
+[ext_resource type="PackedScene" uid="uid://8ivtgf6ikqx8" path="res://characters/velho_lenhador.tscn" id="7_ibgwi"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(8, 208)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
+size = Vector2(152, 6)
 
 [node name="Casa Lenhador" type="Node2D" unique_id=474650144]
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=698764612]
 self_modulate = Color(0.5890956, 0.58909565, 0.5890954, 0.8156863)
 tile_map_data = PackedByteArray("AAACAP7/AAACAAwAAAACAP//AAACAAwAAAD9////AAABAA0AAAD9//7/AAABAAwAAAD9//3/AAABAAwAAAD9//z/AAABAAwAAAD9//v/AAABAAwAAAD9//r/AAABAAwAAAD9//n/AAABAAwAAAD9//j/AAABAAwAAAD9//f/AAABAAwAAAD9//b/AAABAAwAAAD9//X/AAABAAwAAAD+////AAACAAwAAAD/////AAAHABIAAAAAAP//AAACAAwAAAABAP//AAACAAwAAAADAP//AAACAAwAAAAEAP//AAACAAwAAAAFAP7/AAACAAwAAAAGAP//AAAAAA4AAAAFAP//AAACAAwAAAADAP7/AAAHAA4AAAABAP7/AAACAAwAAAAAAP7/AAACAAwAAAD///7/AAAHABEAAAAEAP7/AAACAAwAAAAFAP3/AAACAAwAAAAEAP3/AAACAAwAAAADAP3/AAACAAwAAAACAP3/AAACAAwAAAABAP3/AAACAAwAAAAAAP3/AAACAAwAAAD///3/AAACAAwAAAD+//3/AAACAAwAAAD+//7/AAACAAwAAAD+//T/AAACAAwAAAD+//X/AAACAAwAAAD+//b/AAACAAwAAAD+//f/AAACAAwAAAD+//j/AAACAAwAAAD+//n/AAACAAwAAAD+//r/AAACAAwAAAD+//v/AAACAAwAAAD+//z/AAACAAwAAAD///T/AAACAAwAAAD///X/AAACAAwAAAD///b/AAAHAA4AAAD///f/AAACAAwAAAD///j/AAACAAwAAAD///n/AAACAAwAAAD///r/AAACAAwAAAD///v/AAACAAwAAAD///z/AAACAAwAAAAAAPT/AAACAAwAAAAAAPX/AAACAAwAAAAAAPb/AAACAAwAAAAAAPf/AAACAAwAAAAAAPj/AAACAAwAAAAAAPn/AAACAAwAAAAAAPr/AAACAAwAAAAAAPv/AAACAAwAAAAAAPz/AAACAAwAAAABAPT/AAACAAwAAAABAPX/AAACAAwAAAABAPb/AAACAAwAAAABAPf/AAACAAwAAAABAPj/AAACAAwAAAABAPn/AAACAAwAAAABAPr/AAACAAwAAAABAPv/AAACAAwAAAABAPz/AAACAAwAAAACAPT/AAACAAwAAAACAPX/AAACAAwAAAACAPb/AAACAAwAAAACAPf/AAACAAwAAAACAPj/AAACAAwAAAACAPn/AAACAAwAAAACAPr/AAACAAwAAAACAPv/AAACAAwAAAACAPz/AAACAAwAAAADAPT/AAACAAwAAAADAPX/AAACAAwAAAADAPb/AAACAAwAAAADAPf/AAACAAwAAAADAPj/AAACAAwAAAADAPn/AAACAAwAAAADAPr/AAACAAwAAAADAPv/AAACAAwAAAADAPz/AAACAAwAAAAEAPT/AAACAAwAAAAEAPX/AAACAAwAAAAEAPb/AAACAAwAAAAEAPj/AAACAAwAAAAEAPn/AAACAAwAAAAEAPr/AAACAAwAAAAEAPv/AAACAAwAAAAEAPz/AAACAAwAAAAFAPT/AAACAAwAAAAFAPX/AAACAAwAAAAFAPb/AAAHABEAAAAFAPj/AAACAAwAAAAFAPn/AAACAAwAAAAFAPr/AAACAAwAAAAFAPv/AAACAAwAAAAFAPz/AAACAAwAAAAGAPT/AAABAA4AAAAGAPX/AAABAA4AAAAGAPb/AAABAA4AAAAGAPf/AAABAA4AAAAGAPj/AAABAA4AAAAGAPn/AAABAA4AAAAGAPr/AAABAA4AAAAGAPv/AAABAA4AAAAGAPz/AAABAA4AAAD9//T/AAABAAwAAAAGAP7/AAABAA4AAAAGAP3/AAABAA4AAAD9//P/AAABAAwAAAAGAPP/AAABAA4AAAAFAPP/AAACAAwAAAAEAPP/AAACAAwAAAADAPP/AAACAAwAAAACAPP/AAACAAwAAAABAPP/AAACAAwAAAAAAPP/AAACAAwAAAD///P/AAACAAwAAAD+//P/AAACAAwAAAD9/wAAAAAIAAEAAAD+/wAAAAAIAAEAAAD//wAAAAAIAAEAAAAAAAAAAAAIAAEAAAABAAAAAAAIAAEAAAACAAAAAAAIAAEAAAADAAAAAAAIAAEAAAAEAAAAAAAIAAEAAAAFAAAAAAAIAAEAAAAGAAAAAAAIAAEAAAAEAPf/AAACAAwAAAAFAPf/AAAHABIAAAA=")
-tile_set = ExtResource("1_wj8jd")
+tile_set = ExtResource("1_i6hak")
 
 [node name="Escadas" type="TileMapLayer" parent="." unique_id=154655846]
 tile_map_data = PackedByteArray("AAAEAP//AQAEAAMAAAAEAP7/AQAEAAMAAAAEAP3/AQAEAAMAAAAEAPz/AQAEAAMAAAAEAPv/AQAEAAMAAAAEAPr/AQAEAAMAAAAEAPn/AQAEAAMAAAAEAPj/AQAEAAMAAAA=")
-tile_set = ExtResource("2_ebmcc")
+tile_set = ExtResource("2_j2e6a")
 
 [node name="TileMapLayer3" type="TileMapLayer" parent="." unique_id=1795003563]
 tile_map_data = PackedByteArray("AAAFAPj/AAASAAUAAAADAPj/AAARAAUAAAACAPj/AAARAAUAAAABAPj/AAARAAUAAAAAAPj/AAARAAUAAAD///j/AAARAAUAAAD+//j/AAAQAAUAAAD+//v/AAAQAAUAAAD///v/AAARAAUAAAAAAPv/AAARAAUAAAABAPv/AAARAAUAAAACAPv/AAARAAUAAAADAPv/AAARAAUAAAAFAPv/AAASAAUAAAD+//r/AAAFAAsAAAD9//L/AAAGAAkAAAAGAPL/AAAIAAkAAAAFAPL/AAAHAAkAAAAEAPL/AAAHAAkAAAADAPL/AAAHAAkAAAACAPL/AAAHAAkAAAABAPL/AAAHAAkAAAAAAPL/AAAHAAkAAAD///L/AAAHAAkAAAD+//L/AAAHAAkAAAAGAP//AAARABEAAAAGAP7/AAARABEAAAAGAP3/AAARABEAAAAGAPz/AAARABEAAAAGAPv/AAARABEAAAAGAPr/AAARABEAAAAGAPn/AAARABEAAAAGAPj/AAARABEAAAAGAPf/AAARABEAAAAGAPb/AAARABEAAAAGAPX/AAARABEAAAAGAPT/AAARABEAAAAGAPP/AAARABEAAAD9////AAARABEAAAD9//7/AAARABEAAAD9//3/AAARABEAAAD9//z/AAARABEAAAD9//v/AAARABEAAAD9//r/AAARABEAAAD9//n/AAARABEAAAD9//j/AAARABEAAAD9//f/AAARABEAAAD9//b/AAARABEAAAD9//X/AAARABEAAAD9//T/AAARABEAAAD9//P/AAARABEAAAA=")
-tile_set = ExtResource("1_wj8jd")
+tile_set = ExtResource("1_i6hak")
 
-[node name="Player" parent="." unique_id=764724378 groups=["Player"] instance=ExtResource("4_wss4k")]
+[node name="Player" parent="." unique_id=764724378 instance=ExtResource("3_tubkb")]
 position = Vector2(-7, -18)
 
 [node name="Portas" type="Node" parent="." unique_id=1798452873]
@@ -31,22 +38,54 @@ position = Vector2(-7, -18)
 
 [node name="Lenhador1" type="Marker2D" parent="Portas/Marcadores" unique_id=1791233784 groups=["Retornos"]]
 position = Vector2(-9, -15)
-script = ExtResource("3_ebmcc")
+script = ExtResource("4_nw0m0")
 identificador = "Lenhador1"
 
 [node name="Lenhador2" type="Marker2D" parent="Portas/Marcadores" unique_id=421305378 groups=["Retornos"]]
 position = Vector2(88, -144)
-script = ExtResource("3_ebmcc")
+script = ExtResource("4_nw0m0")
 identificador = "Lenhador2"
 
-[node name="Porta2" parent="Portas" unique_id=1395657105 instance=ExtResource("5_h7nfg")]
+[node name="Porta2" parent="Portas" unique_id=1395657105 instance=ExtResource("5_3upn7")]
 position = Vector2(88, -144)
-script = ExtResource("6_q2qij")
+script = ExtResource("6_i1tow")
 identificador = "Lenhador2"
 tipo_porta = "Sair"
 
-[node name="Porta" parent="Portas" unique_id=1148760691 instance=ExtResource("5_h7nfg")]
+[node name="Porta" parent="Portas" unique_id=1148760691 instance=ExtResource("5_3upn7")]
 position = Vector2(-9, -16)
-script = ExtResource("6_q2qij")
+script = ExtResource("6_i1tow")
 identificador = "Lenhador1"
 tipo_porta = "Sair"
+
+[node name="VelhoLenhador" parent="." unique_id=2025067537 instance=ExtResource("7_ibgwi")]
+position = Vector2(7, -93)
+
+[node name="InvisibleWalls" type="Node" parent="." unique_id=1492276389]
+
+[node name="InvisibleWall" type="StaticBody2D" parent="InvisibleWalls" unique_id=1575847626]
+position = Vector2(-44, -122)
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InvisibleWalls/InvisibleWall" unique_id=1429289060]
+position = Vector2(4, 18)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="InvisibleWall2" type="StaticBody2D" parent="InvisibleWalls" unique_id=996159692]
+position = Vector2(100, -122)
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InvisibleWalls/InvisibleWall2" unique_id=1922973779]
+position = Vector2(4, 18)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="InvisibleWall3" type="StaticBody2D" parent="InvisibleWalls" unique_id=1964733928]
+position = Vector2(31, -212)
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InvisibleWalls/InvisibleWall3" unique_id=210883400]
+position = Vector2(1, 1)
+shape = SubResource("RectangleShape2D_yf5fn")
+
+[node name="JovemSpawn" type="Marker2D" parent="." unique_id=318830656]
+position = Vector2(39, -90)

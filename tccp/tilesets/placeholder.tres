@@ -2,6 +2,9 @@
 
 [ext_resource type="Texture2D" uid="uid://drkyg1hglacc5" path="res://levels/tete 2/melhorado.png" id="1_v4o50"]
 
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_v4o50"]
+polygon = PackedVector2Array(-8, -8, 8, -8, 8, -0.8992939, -8, -0.8992939)
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ujgj0"]
 texture = ExtResource("1_v4o50")
 1:1/0 = 0
@@ -119,6 +122,7 @@ texture = ExtResource("1_v4o50")
 16:5/0 = 0
 16:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -4.068905, -8, -4.068905)
 17:5/0 = 0
+17:5/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_v4o50")
 17:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -4.068905, -8, -4.068905)
 18:5/0 = 0
 18:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -4.068905, -8, -4.068905)
@@ -300,5 +304,6 @@ texture = ExtResource("1_v4o50")
 17:18/0 = 0
 
 [resource]
+occlusion_layer_0/light_mask = 1
 physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_ujgj0")

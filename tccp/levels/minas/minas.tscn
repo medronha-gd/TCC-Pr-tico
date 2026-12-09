@@ -54,6 +54,9 @@ size = Vector2(134, 20)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3gngh"]
 size = Vector2(148, 20)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7numd"]
+size = Vector2(154, 20)
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_57qmd"]
 size = Vector2(20, 10)
 
@@ -719,15 +722,15 @@ animations = [{
 "speed": 10.0
 }]
 
-[node name="Minas" type="Node2D" unique_id=1921150628 node_paths=PackedStringArray("fogo_light", "counter_manager", "jovem_lenhador")]
+[node name="Minas" type="Node2D" unique_id=1921150628 node_paths=PackedStringArray("fogo_light", "lampada_light", "counter_manager")]
 script = ExtResource("1_1pyqu")
 fogo_light = NodePath("PropsAnimados/FogoAnimado/FogoLight")
+lampada_light = NodePath("PropsAnimados/LampadaAnimada/LampadaLight")
 counter_manager = NodePath("CounterManager")
-jovem_lenhador = NodePath("JovemLenhador")
 
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2063591282]
+[node name="EfeitoVinheta" type="CanvasLayer" parent="." unique_id=2063591282]
 
-[node name="ShaderRect" type="ColorRect" parent="CanvasLayer" unique_id=1111752133]
+[node name="ShaderRect" type="ColorRect" parent="EfeitoVinheta" unique_id=1111752133]
 unique_name_in_owner = true
 material = SubResource("ShaderMaterial_g4v7s")
 propagate_maximum_size = true
@@ -744,7 +747,7 @@ metadata/_edit_use_anchors_ = true
 metadata/_edit_lock_ = true
 
 [node name="Player" parent="." unique_id=764724378 instance=ExtResource("2_24hua")]
-position = Vector2(-314, -14)
+position = Vector2(-395, -47)
 
 [node name="PushableObject" parent="." unique_id=1773729127 instance=ExtResource("3_tpomt")]
 position = Vector2(-127, 8)
@@ -801,6 +804,14 @@ position = Vector2(1, 21)
 shape = SubResource("RectangleShape2D_3gngh")
 debug_color = Color(0.85092807, 0.0008763647, 0.89913726, 0.41960785)
 
+[node name="BoxKillzone4" parent="Killzones" unique_id=1246873331 node_paths=PackedStringArray("respawn_point") instance=ExtResource("5_x4fy3")]
+visible = false
+position = Vector2(187, 159)
+respawn_point = NodePath("../../RespawnPoints/RP3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzones/BoxKillzone4" unique_id=158798232]
+shape = SubResource("RectangleShape2D_7numd")
+
 [node name="RespawnPoints" type="Node" parent="." unique_id=160195119]
 
 [node name="RP" type="Marker2D" parent="RespawnPoints" unique_id=1375341659]
@@ -808,6 +819,9 @@ position = Vector2(-313, -9)
 
 [node name="RP2" type="Marker2D" parent="RespawnPoints" unique_id=536104700]
 position = Vector2(-271, 214)
+
+[node name="RP3" type="Marker2D" parent="RespawnPoints" unique_id=57683801]
+position = Vector2(87, 113)
 
 [node name="PathMaker" parent="." unique_id=1244830618 instance=ExtResource("6_1q58l")]
 position = Vector2(-376, 237)

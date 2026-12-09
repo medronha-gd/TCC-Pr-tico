@@ -15,5 +15,6 @@ var in_killzone: bool = false
 
 
 #region Flags de dialogo
-var aceitou_buscar_neto: bool = false
-var salvou_neto_caverna: bool = false
+var aceitou_buscar_neto: bool = false # alterado em mundo_01.dialogue
+var salvou_neto_caverna: bool = false # alterado em minas.gd, usado em mundo_01.dialogue
+#endregion

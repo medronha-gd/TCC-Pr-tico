@@ -4,6 +4,8 @@ extends Node
 var estado_mundo: int = 1
 var porta_origem: String = ""
 var chuva: int = 1
+
+
 func addchuva():
 	chuva = chuva+1
 	if chuva > 40:
@@ -12,6 +14,7 @@ func addchuva():
 		estado_mundo = 2
 	else:
 		estado_mundo = 1
+
 
 func posicionar_personagem(identificador: String):
 	var pontos = get_tree().get_nodes_in_group("Retornos")
@@ -46,11 +49,11 @@ func sair_da_casa():
 
 	match estado_mundo:
 		1:
-			caminho_mapa = "res://levels/tete 2/vila1.tscn"
+			caminho_mapa = "res://levels/vila/vila1.tscn"
 		2:
-			caminho_mapa = "res://levels/tete 2/vila2.tscn"
+			caminho_mapa = "res://levels/vila/vila2.tscn"
 		3:
-			caminho_mapa = "res://levels/tete 2/vila3.tscn"
+			caminho_mapa = "res://levels/vila/vila3.tscn"
 
 	if caminho_mapa == "":
 		push_error("Estado do mundo inválido.")

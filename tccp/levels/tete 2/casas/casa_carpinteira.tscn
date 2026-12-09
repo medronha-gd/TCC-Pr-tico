@@ -1,0 +1,80 @@
+[gd_scene format=4 uid="uid://di7hhwrdbdbp1"]
+
+[ext_resource type="TileSet" uid="uid://byn8p4amyi88q" path="res://tilesets/placeholder.tres" id="1_ngpre"]
+[ext_resource type="TileSet" uid="uid://dkad5jcynqfwa" path="res://tilesets/escada.tres" id="2_si7eg"]
+[ext_resource type="Script" uid="uid://intv0rq2amyu" path="res://Scripts/Retorno.gd" id="3_x7xqu"]
+[ext_resource type="PackedScene" uid="uid://3k8sr6kw142k" path="res://player/player.tscn" id="4_4df8k"]
+[ext_resource type="PackedScene" uid="uid://o8k073hct35n" path="res://Scripts/porta.tscn" id="5_4c0qk"]
+[ext_resource type="Script" uid="uid://gwdpsawj4qr1" path="res://Scripts/Porta.gd" id="6_epldg"]
+[ext_resource type="PackedScene" uid="uid://cy4edxlx5lya3" path="res://characters/carpinteira.tscn" id="7_fhp0k"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(8, 86)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
+size = Vector2(160, 6)
+
+[node name="casa Carpinteira" type="Node2D" unique_id=304359725]
+
+[node name="Fundo" type="TileMapLayer" parent="." unique_id=1869957742]
+self_modulate = Color(0.5998733, 0.59987336, 0.5998734, 0.8156863)
+tile_map_data = PackedByteArray("AAAAAP//AAABAA0AAAAAAP7/AAABAAwAAAAAAP3/AAABAAwAAAAAAPz/AAABAAwAAAAAAPv/AAABAAwAAAACAP//AAAHABIAAAADAP//AAACAAwAAAAEAP//AAACAAwAAAAFAP//AAACAAwAAAAGAP//AAACAAwAAAAHAP//AAACAAwAAAAIAP//AAACAAwAAAAJAP//AAAAAA4AAAAJAP7/AAABAA4AAAAJAP3/AAABAA4AAAAJAPz/AAABAA4AAAAJAPv/AAABAA4AAAABAPv/AAACAAwAAAABAPz/AAACAAwAAAABAP3/AAACAAwAAAACAPv/AAACAAwAAAACAPz/AAACAAwAAAACAP3/AAACAAwAAAADAPv/AAACAAwAAAADAPz/AAACAAwAAAADAP3/AAACAAwAAAADAP7/AAACAAwAAAAEAPv/AAACAA0AAAAEAPz/AAACAAwAAAAEAP3/AAACAAwAAAAEAP7/AAACAAwAAAAFAPv/AAACAAwAAAAFAPz/AAACAAwAAAAFAP3/AAACAAwAAAAFAP7/AAACAAwAAAAGAPv/AAACAAwAAAAGAPz/AAACAAwAAAAGAP3/AAACAAwAAAAGAP7/AAAHAA4AAAAHAPv/AAACAAwAAAAHAPz/AAACAAwAAAAHAP3/AAACAAwAAAAHAP7/AAACAAwAAAAIAPv/AAACAAwAAAAIAPz/AAACAAwAAAAIAP3/AAACAAwAAAAIAP7/AAACAAwAAAACAP7/AAAHABEAAAABAP7/AAACAAwAAAABAP//AAACAAwAAAAAAAAAAAAIAAEAAAABAAAAAAAIAAEAAAACAAAAAAAIAAEAAAADAAAAAAAIAAEAAAAEAAAAAAAIAAEAAAAFAAAAAAAIAAEAAAAGAAAAAAAIAAEAAAAHAAAAAAAIAAEAAAAIAAAAAAAIAAEAAAAJAAAAAAAIAAEAAAAAAPr/AAAGAAkAAAABAPr/AAAHAAkAAAACAPr/AAAHAAkAAAADAPr/AAAHAAkAAAAEAPr/AAAHAAkAAAAFAPr/AAAHAAkAAAAGAPr/AAAHAAkAAAAHAPr/AAAHAAkAAAAIAPr/AAAHAAkAAAAJAPr/AAAIAAkAAAA=")
+tile_set = ExtResource("1_ngpre")
+metadata/_edit_lock_ = true
+
+[node name="Escadas" type="TileMapLayer" parent="." unique_id=1588056736]
+tile_map_data = PackedByteArray("AAAIAP//AQAEAAQAAAAIAP7/AQAEAAQAAAAIAP3/AQAEAAMAAAA=")
+tile_set = ExtResource("2_si7eg")
+metadata/_edit_lock_ = true
+
+[node name="Plataformas" type="TileMapLayer" parent="." unique_id=1589679471]
+tile_map_data = PackedByteArray("AAAJAP//AAARABEAAAAJAP7/AAARABEAAAAJAP3/AAARABEAAAAJAPz/AAARABEAAAAJAPv/AAARABEAAAAAAPv/AAARABEAAAAAAPz/AAARABEAAAAAAP3/AAARABEAAAAAAP7/AAARABEAAAAAAP//AAARABEAAAAHAP3/AAARAAUAAAAGAP3/AAARAAUAAAAFAP3/AAARAAUAAAA=")
+tile_set = ExtResource("1_ngpre")
+metadata/_edit_lock_ = true
+
+[node name="Player" parent="." unique_id=764724378 instance=ExtResource("4_4df8k")]
+position = Vector2(40, -18)
+
+[node name="Portas" type="Node" parent="." unique_id=1693548329]
+
+[node name="Marcadores" type="Node" parent="Portas" unique_id=1750221323]
+
+[node name="Carpinteira" type="Marker2D" parent="Portas/Marcadores" unique_id=1530788465 groups=["Retornos"]]
+position = Vector2(40, -14)
+script = ExtResource("3_x7xqu")
+identificador = "Carpinteira"
+
+[node name="Porta" parent="Portas" unique_id=1148760691 instance=ExtResource("5_4c0qk")]
+position = Vector2(40, -16)
+script = ExtResource("6_epldg")
+identificador = "Carpinteira"
+tipo_porta = "Sair"
+
+[node name="Carpinteira" parent="." unique_id=1186470547 instance=ExtResource("7_fhp0k")]
+position = Vector2(86, -58)
+
+[node name="InvisibleWallls" type="Node" parent="." unique_id=641272998]
+
+[node name="InvisibleWall" type="StaticBody2D" parent="InvisibleWallls" unique_id=1521926033]
+position = Vector2(2, -43)
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InvisibleWallls/InvisibleWall" unique_id=2088245182]
+position = Vector2(6, 0)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="InvisibleWall2" type="StaticBody2D" parent="InvisibleWallls" unique_id=274451567]
+position = Vector2(146.56, -41)
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InvisibleWallls/InvisibleWall2" unique_id=1212277694]
+position = Vector2(6, -1)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="InvisibleWall3" type="StaticBody2D" parent="InvisibleWallls" unique_id=1328405807]
+position = Vector2(84, -91)
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InvisibleWallls/InvisibleWall3" unique_id=466243880]
+position = Vector2(-4, 7)
+shape = SubResource("RectangleShape2D_yf5fn")

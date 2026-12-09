@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="TCCP"
-run/main_scene="uid://3k8sr6kw142k"
+run/main_scene="uid://cm7ectra5no84"
 config/features=PackedStringArray("4.7", "Forward Plus")
 run/max_fps=60
 boot_splash/bg_color=Color(0, 0, 0, 1)
@@ -60,7 +60,11 @@ folder_colors={
 "res://autoloads/": "yellow",
 "res://dialogues/": "purple",
 "res://gui/": "green",
-"res://levels/minas/": "green",
+"res://levels/": "pink",
+"res://levels/minas/": "teal",
+"res://levels/tete 2/": "teal",
+"res://levels/tete 2/casas/": "orange",
+"res://levels/vila/": "teal",
 "res://player/": "blue"
 }
 

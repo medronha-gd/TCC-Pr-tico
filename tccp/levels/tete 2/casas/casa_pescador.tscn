@@ -1,33 +1,40 @@
 [gd_scene format=4 uid="uid://bdjdrr06y1kxl"]
 
-[ext_resource type="TileSet" uid="uid://byn8p4amyi88q" path="res://new_tile_set.tres" id="1_8uy4d"]
-[ext_resource type="TileSet" uid="uid://dkad5jcynqfwa" path="res://escada.tres" id="2_u3dul"]
-[ext_resource type="Script" uid="uid://intv0rq2amyu" path="res://Scripts/Retorno.gd" id="3_2rkxs"]
-[ext_resource type="PackedScene" uid="uid://3k8sr6kw142k" path="res://player/player.tscn" id="4_68at1"]
-[ext_resource type="PackedScene" uid="uid://o8k073hct35n" path="res://Scripts/porta.tscn" id="5_al2w0"]
-[ext_resource type="Script" uid="uid://gwdpsawj4qr1" path="res://Scripts/Porta.gd" id="6_y3us8"]
+[ext_resource type="TileSet" uid="uid://byn8p4amyi88q" path="res://tilesets/placeholder.tres" id="1_dur7i"]
+[ext_resource type="TileSet" uid="uid://dkad5jcynqfwa" path="res://tilesets/escada.tres" id="2_53kd7"]
+[ext_resource type="PackedScene" uid="uid://3k8sr6kw142k" path="res://player/player.tscn" id="3_onn5o"]
+[ext_resource type="Script" uid="uid://intv0rq2amyu" path="res://Scripts/Retorno.gd" id="4_jerx1"]
+[ext_resource type="PackedScene" uid="uid://o8k073hct35n" path="res://Scripts/porta.tscn" id="5_araqu"]
+[ext_resource type="Script" uid="uid://gwdpsawj4qr1" path="res://Scripts/Porta.gd" id="6_kbjwg"]
+[ext_resource type="PackedScene" uid="uid://c1iwo25sh1gpn" path="res://characters/pescador.tscn" id="7_53kd7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(8, 96)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
+size = Vector2(153, 6.9800034)
 
 [node name="casa pescador" type="Node2D" unique_id=1426531136]
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1729537298]
 self_modulate = Color(0.6117647, 0.6117647, 0.6117647, 0.8156863)
 tile_map_data = PackedByteArray("AAAAAP//AAABAA0AAAABAP//AAAHABIAAAACAP//AAACAAwAAAADAP//AAACAAwAAAAEAP//AAACAAwAAAAFAP//AAACAAwAAAAGAP//AAACAAwAAAAHAP//AAACAAwAAAAIAP//AAACAAwAAAAJAP//AAAAAA4AAAAJAP7/AAABAA4AAAAJAP3/AAABAA4AAAAJAPz/AAABAA4AAAAJAPv/AAABAA4AAAAJAPr/AAABAA4AAAAAAP7/AAABAAwAAAAAAP3/AAABAAwAAAAAAPz/AAABAAwAAAAAAPv/AAABAAwAAAAAAPr/AAABAAwAAAAFAP3/AAACAAwAAAABAPr/AAACAAwAAAABAPv/AAACAAwAAAABAPz/AAACAAwAAAABAP3/AAACAAwAAAABAP7/AAAHABEAAAACAPr/AAACAAwAAAACAPv/AAACAAwAAAACAPz/AAACAAwAAAACAP3/AAACAAwAAAACAP7/AAACAAwAAAADAPr/AAACAAwAAAADAPv/AAACAAwAAAADAPz/AAACAAwAAAADAP3/AAACAAwAAAADAP7/AAACAAwAAAAEAPr/AAACAAwAAAAEAPv/AAACAAwAAAAEAPz/AAACAAwAAAAEAP3/AAACAAwAAAAEAP7/AAACAAwAAAAFAPr/AAACAAwAAAAFAPv/AAACAAwAAAAFAPz/AAACAAwAAAAFAP7/AAACAAwAAAAGAPr/AAACAAwAAAAGAPv/AAACAAwAAAAGAPz/AAACAAwAAAAGAP3/AAAHAA4AAAAGAP7/AAACAAwAAAAHAPr/AAACAAwAAAAHAPv/AAACAAwAAAAHAPz/AAACAAwAAAAHAP3/AAACAAwAAAAHAP7/AAACAAwAAAAIAPr/AAACAAwAAAAIAPv/AAACAAwAAAAIAPz/AAACAAwAAAAIAP3/AAACAAwAAAAIAP7/AAACAAwAAAAAAAAAAAARAAUAAAABAAAAAAARAAUAAAACAAAAAAARAAUAAAADAAAAAAARAAUAAAAEAAAAAAARAAUAAAAFAAAAAAARAAUAAAAGAAAAAAARAAUAAAAHAAAAAAARAAUAAAAIAAAAAAARAAUAAAAJAAAAAAARAAUAAAA=")
-tile_set = ExtResource("1_8uy4d")
+tile_set = ExtResource("1_dur7i")
 
 [node name="TileMapLayer4" type="TileMapLayer" parent="." unique_id=193420242]
 self_modulate = Color(0.6117647, 0.6117647, 0.6117647, 0.8156863)
 tile_map_data = PackedByteArray("AAAIAPz/AQAEAAMAAAAIAP3/AQAEAAMAAAAIAP7/AQAEAAMAAAA=")
-tile_set = ExtResource("2_u3dul")
+tile_set = ExtResource("2_53kd7")
 
 [node name="TileMapLayer2" type="TileMapLayer" parent="." unique_id=2037916281]
 tile_map_data = PackedByteArray("AAAGAP//AAAHAAoAAAAFAP//AAAHAAoAAAAFAP7/AAAHAAkAAAAGAP7/AAAHAAkAAAAEAP//AAAHAAsAAAAEAP7/AAAHAAkAAAAIAP//AAAHAAwAAAAIAP7/AAAHAAkAAAAHAP//AAAMABIAAAABAPn/AAAHAAkAAAACAPn/AAAHAAkAAAADAPn/AAAHAAkAAAAGAPn/AAAHAAkAAAAHAPn/AAAHAAkAAAAIAPn/AAAHAAkAAAAFAPn/AAAHAAkAAAAEAPn/AAAHAAkAAAAJAPn/AAAIAAkAAAAAAPn/AAAGAAkAAAAAAP//AAARABEAAAAAAP7/AAARABEAAAAAAP3/AAARABEAAAAAAPz/AAARABEAAAAAAPv/AAARABEAAAAAAPr/AAARABEAAAAJAP//AAARABEAAAAJAP7/AAARABEAAAAJAP3/AAARABEAAAAJAPz/AAARABEAAAAJAPv/AAARABEAAAAJAPr/AAARABEAAAAHAPz/AAAOAAwAACA=")
-tile_set = ExtResource("1_8uy4d")
+tile_set = ExtResource("1_dur7i")
 
 [node name="TileMapLayer3" type="TileMapLayer" parent="." unique_id=1484426435]
 tile_map_data = PackedByteArray("AAAHAPz/AAARAAUAAAAGAPz/AAARAAUAAAAFAPz/AAARAAUAAAAEAPz/AAARAAUAAAADAPz/AAARAAUAAAACAPz/AAARAAUAAAABAPz/AAARAAUAAAADAPv/AAADABIAAAABAPv/AAADABIAAAABAPr/AAADABIAAAACAPv/AAADABIAAAAEAPv/AAADABIAAAAEAPr/AAADABIAAAAFAPv/AAADABIAAAA=")
-tile_set = ExtResource("1_8uy4d")
+tile_set = ExtResource("1_dur7i")
 
-[node name="Player" parent="." unique_id=764724378 groups=["Player"] instance=ExtResource("4_68at1")]
+[node name="Player" parent="." unique_id=764724378 instance=ExtResource("3_onn5o")]
 position = Vector2(26, -18)
 
 [node name="Portas" type="Node" parent="." unique_id=92824556]
@@ -36,11 +43,37 @@ position = Vector2(26, -18)
 
 [node name="Pescador" type="Marker2D" parent="Portas/Marcadores" unique_id=1898322389 groups=["Retornos"]]
 position = Vector2(24, -15)
-script = ExtResource("3_2rkxs")
+script = ExtResource("4_jerx1")
 identificador = "Pescador"
 
-[node name="Porta" parent="Portas" unique_id=1148760691 instance=ExtResource("5_al2w0")]
+[node name="Porta" parent="Portas" unique_id=1148760691 instance=ExtResource("5_araqu")]
 position = Vector2(24, -16)
-script = ExtResource("6_y3us8")
+script = ExtResource("6_kbjwg")
 identificador = "Pescador"
 tipo_porta = "Sair"
+
+[node name="IvisibleWallls" type="Node" parent="." unique_id=21437333]
+
+[node name="InvisibleWall" type="StaticBody2D" parent="IvisibleWallls" unique_id=1224075972]
+position = Vector2(8.13, -51.09)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="IvisibleWallls/InvisibleWall" unique_id=1856895410]
+position = Vector2(-0.13000011, 3.0900002)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="InvisibleWall2" type="StaticBody2D" parent="IvisibleWallls" unique_id=1291645735]
+position = Vector2(152.62, -51)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="IvisibleWallls/InvisibleWall2" unique_id=512699180]
+position = Vector2(-0.13000011, 3.0900002)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="InvisibleWall3" type="StaticBody2D" parent="IvisibleWallls" unique_id=962127614]
+position = Vector2(81, -99.02)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="IvisibleWallls/InvisibleWall3" unique_id=1978450856]
+position = Vector2(-0.5, -0.48999786)
+shape = SubResource("RectangleShape2D_yf5fn")
+
+[node name="Pescador" parent="." unique_id=238585255 instance=ExtResource("7_53kd7")]
+position = Vector2(83, -10)

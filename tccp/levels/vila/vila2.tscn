@@ -35,7 +35,7 @@ tile_map_data = PackedByteArray("AAAZAAoAAAASAAUAAAAXAAoAAAARAAUAAAAWAAoAAAARAAU
 [node name="TileMapLayer3" parent="." unique_id=122912258 instance=ExtResource("4_v70j3")]
 tile_map_data = PackedByteArray("AAACAAsAAAAMAAQAAAADAAsAAAANAAQAAAALAA0AAAALAAQAAAALAA4AAAAIAAEAAAAqAAwAAAAOAAsAAAAWABIAAAAJAAEAAAAYABIAAAAHAAEAAAA=")
 
-[node name="Player" parent="." unique_id=764724378 groups=["Player"] instance=ExtResource("5_4fhto")]
+[node name="Player" parent="." unique_id=764724378 instance=ExtResource("5_4fhto")]
 position = Vector2(508, 222)
 
 [node name="Portas" type="Node" parent="." unique_id=1732446574]
@@ -111,3 +111,4 @@ cena_destino = "uid://di7hhwrdbdbp1"
 [node name="Porta6" parent="Portas" unique_id=1677389740 instance=ExtResource("8_v70j3")]
 position = Vector2(8, 177)
 script = ExtResource("9_4fhto")
+cena_destino = "uid://bpr3huvxugg5y"
