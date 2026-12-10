@@ -29,7 +29,7 @@ $> Flags.aceitou_buscar_neto = true
 ~ pescador
 
 
-if Flags.aceitou_buscar_neto == true:
+if Flags.aceitou_buscar_neto == true and not Flags.salvou_neto_caverna:
 	- Você viu o neto do lenhador?
 		$> Global.addchuva()
 
@@ -48,7 +48,7 @@ else:
 ~ judite
 
 
-if Flags.aceitou_buscar_neto == true:
+if Flags.aceitou_buscar_neto == true and not Flags.salvou_neto_caverna:
 	- Você viu o neto do lenhador?
 		$> Global.addchuva()
 	

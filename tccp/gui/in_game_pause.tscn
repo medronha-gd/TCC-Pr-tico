@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bbcsx4g6jqji2"]
 
 [ext_resource type="Script" uid="uid://bpbfm07p2blqy" path="res://gui/in_game_pause.gd" id="1_7aryx"]
+[ext_resource type="Script" uid="uid://do5hw6gyt4wcj" path="res://addons/godot_ui_animations/animation_nodes/animation_scale.gd" id="2_e68lb"]
 
 [node name="InGamePause" type="CanvasLayer" unique_id=1998804779 node_paths=PackedStringArray("resume", "quit", "restart")]
 layer = 125
@@ -38,13 +39,25 @@ unique_name_in_owner = true
 layout_mode = 2
 text = "Resume"
 
+[node name="AnimationScale" type="Node" parent="ButtonContainer/Resume" unique_id=1042506790]
+script = ExtResource("2_e68lb")
+metadata/_custom_type_script = "uid://do5hw6gyt4wcj"
+
 [node name="Quit" type="Button" parent="ButtonContainer" unique_id=621650923]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Sair"
+
+[node name="AnimationScale" type="Node" parent="ButtonContainer/Quit" unique_id=1782755075]
+script = ExtResource("2_e68lb")
+metadata/_custom_type_script = "uid://do5hw6gyt4wcj"
 
 [node name="Restart" type="Button" parent="ButtonContainer" unique_id=1475630804]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Restart
 "
+
+[node name="AnimationScale" type="Node" parent="ButtonContainer/Restart" unique_id=1342348583]
+script = ExtResource("2_e68lb")
+metadata/_custom_type_script = "uid://do5hw6gyt4wcj"

@@ -1,0 +1,371 @@
+[gd_scene format=3 uid="uid://bfc1v4mgsr5ns"]
+
+[ext_resource type="Texture2D" uid="uid://bdqc66ga1068u" path="res://addons/Plains parallax separate layers/forest.png" id="1_jm5cp"]
+[ext_resource type="Script" uid="uid://wl2lnldo4slf" path="res://levels/intro/intro.gd" id="1_vi36b"]
+[ext_resource type="Texture2D" uid="uid://7wgtcjpbme6f" path="res://addons/Plains parallax separate layers/plains.png" id="2_buc10"]
+[ext_resource type="PackedScene" uid="uid://cm7ectra5no84" path="res://levels/vila/vila1.tscn" id="2_tkpvh"]
+[ext_resource type="Texture2D" uid="uid://du6huall8mun8" path="res://addons/Plains parallax separate layers/sky.png" id="3_dps4b"]
+[ext_resource type="Texture2D" uid="uid://dh8gxtosfge5f" path="res://addons/Plains parallax separate layers/hill.png" id="4_buc10"]
+[ext_resource type="Texture2D" uid="uid://v3wluj0dn62n" path="res://player/sprites/walk.png" id="5_4t00f"]
+[ext_resource type="Texture2D" uid="uid://b7e3ldbxdo6ix" path="res://addons/Plains parallax separate layers/grass.png" id="5_dps4b"]
+[ext_resource type="Texture2D" uid="uid://c6of4gcik54hj" path="res://addons/Plains parallax separate layers/clouds.png" id="6_55mfy"]
+[ext_resource type="Script" uid="uid://do5hw6gyt4wcj" path="res://addons/godot_ui_animations/animation_nodes/animation_scale.gd" id="9_v5kd1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vi36b"]
+atlas = ExtResource("5_4t00f")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_55mfy"]
+atlas = ExtResource("5_4t00f")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v5kd1"]
+atlas = ExtResource("5_4t00f")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tkpvh"]
+atlas = ExtResource("5_4t00f")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7av6i"]
+atlas = ExtResource("5_4t00f")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yn00a"]
+atlas = ExtResource("5_4t00f")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w66de"]
+atlas = ExtResource("5_4t00f")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yvnmw"]
+atlas = ExtResource("5_4t00f")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vmshm"]
+atlas = ExtResource("5_4t00f")
+region = Rect2(512, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_so0te"]
+atlas = ExtResource("5_4t00f")
+region = Rect2(576, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7q8fw"]
+atlas = ExtResource("5_4t00f")
+region = Rect2(640, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ba4ys"]
+atlas = ExtResource("5_4t00f")
+region = Rect2(704, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vi36b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_55mfy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v5kd1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tkpvh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7av6i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yn00a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w66de")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yvnmw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vmshm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_so0te")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7q8fw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ba4ys")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 10.0
+}]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vmshm"]
+
+[sub_resource type="Gradient" id="Gradient_4t00f"]
+colors = PackedColorArray(0.101960786, 0.101960786, 0.101960786, 0.85882354, 0.012617188, 0.012617188, 0.012617188, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_57qmd"]
+gradient = SubResource("Gradient_4t00f")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yn00a"]
+bg_color = Color(0.006686985, 0.006686985, 0.006686985, 0.5803922)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.19076228, 0.19076237, 0.19076213, 0)
+border_blend = true
+corner_detail = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tkpvh"]
+bg_color = Color(0, 0.04636157, 0, 0.30980393)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.19215687, 0.19215687, 0.19215687, 0.09803922)
+border_blend = true
+corner_detail = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7av6i"]
+bg_color = Color(0.66245234, 0.66245234, 0.6624523, 0.5803922)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.19076228, 0.19076237, 0.19076213, 0)
+border_blend = true
+corner_detail = 20
+
+[sub_resource type="InputEventKey" id="InputEventKey_tkpvh"]
+device = -1
+keycode = 4194309
+
+[sub_resource type="Shortcut" id="Shortcut_tkpvh"]
+events = [SubResource("InputEventKey_tkpvh")]
+
+[node name="Intro" type="CanvasLayer" unique_id=749493464 node_paths=PackedStringArray("fundo_texto", "intro_text", "scroll_container", "start")]
+script = ExtResource("1_vi36b")
+vila_1 = ExtResource("2_tkpvh")
+fundo_texto = NodePath("Panel/FundoTexto")
+intro_text = NodePath("Panel/FundoTexto/MarginContainer/ScrollContainer/IntroText")
+scroll_container = NodePath("Panel/FundoTexto/MarginContainer/ScrollContainer")
+start = NodePath("Panel/FundoTexto/MarginButton/Start")
+
+[node name="HillParalax" type="Parallax2D" parent="." unique_id=1506757931]
+scroll_scale = Vector2(0.4, 0.4)
+scroll_offset = Vector2(1703.5, 390.865)
+repeat_size = Vector2(640, 0)
+autoscroll = Vector2(30, 0)
+repeat_times = 5
+ignore_camera_scroll = true
+metadata/_edit_lock_ = true
+
+[node name="Hill" type="Sprite2D" parent="HillParalax" unique_id=395715132]
+self_modulate = Color(0.7829799, 0.7829799, 0.7829799, 1)
+texture = ExtResource("4_buc10")
+
+[node name="ForestParalax" type="Parallax2D" parent="." unique_id=2042363030]
+scroll_scale = Vector2(0.5, 0.5)
+scroll_offset = Vector2(-533, 308)
+repeat_size = Vector2(640, 0)
+autoscroll = Vector2(50, 0)
+repeat_times = 3
+ignore_camera_scroll = true
+metadata/_edit_lock_ = true
+
+[node name="Forest" type="Sprite2D" parent="ForestParalax" unique_id=800450067]
+self_modulate = Color(0.62959415, 0.62959415, 0.62959415, 1)
+texture = ExtResource("1_jm5cp")
+centered = false
+
+[node name="PlainsParalax" type="Parallax2D" parent="." unique_id=1352109627]
+scroll_scale = Vector2(0.9, 0.9)
+scroll_offset = Vector2(0, 308)
+repeat_size = Vector2(640, 0)
+autoscroll = Vector2(150, 0)
+repeat_times = 3
+ignore_camera_scroll = true
+metadata/_edit_lock_ = true
+
+[node name="Plains" type="Sprite2D" parent="PlainsParalax" unique_id=1351450496]
+self_modulate = Color(0.735357, 0.735357, 0.735357, 1)
+texture = ExtResource("2_buc10")
+centered = false
+
+[node name="FundoCeu" type="TextureRect" parent="." unique_id=1192331128]
+self_modulate = Color(0.641934, 0.641934, 0.641934, 1)
+z_index = -1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("3_dps4b")
+metadata/_edit_lock_ = true
+
+[node name="CloudParalax" type="Parallax2D" parent="." unique_id=479808069]
+z_index = -1
+scroll_offset = Vector2(172, -337)
+repeat_size = Vector2(640, 0)
+autoscroll = Vector2(100, 0)
+repeat_times = 5
+ignore_camera_scroll = true
+metadata/_edit_lock_ = true
+
+[node name="Clouds" type="Sprite2D" parent="CloudParalax" unique_id=1437597951]
+self_modulate = Color(0.47007585, 0.47007585, 0.47007585, 1)
+position = Vector2(-132, 546)
+texture = ExtResource("6_55mfy")
+centered = false
+
+[node name="Clouds2" type="Sprite2D" parent="CloudParalax" unique_id=874988930]
+self_modulate = Color(0.5330367, 0.5330367, 0.5330367, 1)
+position = Vector2(373, 363)
+texture = ExtResource("6_55mfy")
+centered = false
+
+[node name="Cavaleiro" type="AnimatedSprite2D" parent="." unique_id=449916433]
+position = Vector2(804, 505)
+scale = Vector2(6, 6)
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+animation = &"walk"
+autoplay = "walk"
+metadata/_edit_lock_ = true
+
+[node name="GrassParalax" type="Parallax2D" parent="." unique_id=436724152]
+scroll_scale = Vector2(6, 6)
+scroll_offset = Vector2(0, -203)
+repeat_size = Vector2(640, 0)
+autoscroll = Vector2(250, 0)
+repeat_times = 5
+ignore_camera_scroll = true
+metadata/_edit_lock_ = true
+
+[node name="Grass" type="Sprite2D" parent="GrassParalax" unique_id=1901647102]
+position = Vector2(628, 513)
+texture = ExtResource("5_dps4b")
+centered = false
+
+[node name="Panel" type="Panel" parent="." unique_id=1340153389]
+anchors_preset = -1
+anchor_left = 0.026909722
+anchor_top = 0.1388889
+anchor_right = 0.38194445
+anchor_bottom = 0.8611111
+grow_vertical = 2
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxEmpty_vmshm")
+metadata/_edit_use_anchors_ = true
+
+[node name="FundoTexto" type="TextureRect" parent="Panel" unique_id=356572915]
+unique_name_in_owner = true
+texture_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture1D_57qmd")
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel/FundoTexto" unique_id=229139362]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.057692293
+anchor_right = 1.0
+anchor_bottom = 0.76495725
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 30
+metadata/_edit_use_anchors_ = true
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Panel/FundoTexto/MarginContainer" unique_id=918721004]
+unique_name_in_owner = true
+layout_mode = 2
+follow_focus = true
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 3
+
+[node name="IntroText" type="RichTextLabel" parent="Panel/FundoTexto/MarginContainer/ScrollContainer" unique_id=2119458624]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+bbcode_enabled = true
+text = "
+
+
+
+
+
+
+
+
+
+Uma igreja erguida entre as casas, suas torres apontando para o céu como se para alcançar a glória. Muros brancos, cercas antigas e pássaros que cruzam o horizonte sem se preocupar com o que encontram pelo caminho. Há sinais por toda parte, embora poucos pareçam interessados em procurá-los.
+
+E, entre tantas coisas que passam despercebidas, há também um cavaleiro.
+
+Um cavaleiro marginal, lavado pelas águas dos ribeirões e marcado pelas terras que percorreu. Conheceu torres e cemitérios, homens e seus velórios. Um sujeito que parece carregar consigo mais histórias do que deveria. Não é exatamente o tipo de figura que alguém gostaria de encontrar à porta de casa.
+
+É um mensageiro de coisas que sempre estiveram por aí, muito antes de alguém se dar ao trabalho de prestar atenção. Ele fala das cores mórbidas que se aproximam, dos homens sórdidos e dos temporais que ainda hão de chegar.
+
+E, como costuma acontecer com mensageiros desse tipo, ninguém parece muito interessado em escutá-lo.
+
+Você não acreditaria nele, não é? Bem, não seria o primeiro.
+
+Enfim, temos uma jornada pela frente. Nosso cavaleiro acaba de chegar a uma pequena vila. Há uma barragem por perto, algumas pessoas vivendo suas vidas e uma chuva se aproximando.
+
+Não se preocupe, ainda há tempo.
+
+Sempre há tempo..."
+fit_content = true
+scroll_active = false
+autowrap_mode = 2
+shortcut_keys_enabled = false
+visible_characters_behavior = 1
+
+[node name="MarginButton" type="MarginContainer" parent="Panel/FundoTexto" unique_id=644507049]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -110.5
+offset_top = -107.0
+offset_right = 110.5
+offset_bottom = -42.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 4
+theme_override_constants/margin_bottom = 4
+
+[node name="Start" type="Button" parent="Panel/FundoTexto/MarginButton" unique_id=1457770630]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_yn00a")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_tkpvh")
+theme_override_styles/hover = SubResource("StyleBoxFlat_7av6i")
+action_mode = 0
+button_mask = 7
+shortcut = SubResource("Shortcut_tkpvh")
+text = "Jogar"
+autowrap_mode = 2
+
+[node name="AnimationScale" type="Node" parent="Panel/FundoTexto/MarginButton/Start" unique_id=529095456]
+script = ExtResource("9_v5kd1")
+metadata/_custom_type_script = "uid://do5hw6gyt4wcj"

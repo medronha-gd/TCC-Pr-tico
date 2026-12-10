@@ -1,7 +1,9 @@
 [gd_scene format=4 uid="uid://v66tmnp3ouc2"]
 
 [ext_resource type="TileSet" uid="uid://byn8p4amyi88q" path="res://tilesets/placeholder.tres" id="1_i6hak"]
+[ext_resource type="Script" uid="uid://xkk6yib8vsi" path="res://levels/tete 2/casas/casa_lenhador.gd" id="1_j2e6a"]
 [ext_resource type="TileSet" uid="uid://dkad5jcynqfwa" path="res://tilesets/escada.tres" id="2_j2e6a"]
+[ext_resource type="PackedScene" uid="uid://chdhp5nwsdf2b" path="res://characters/jovem_lenhador.tscn" id="2_tubkb"]
 [ext_resource type="PackedScene" uid="uid://3k8sr6kw142k" path="res://player/player.tscn" id="3_tubkb"]
 [ext_resource type="Script" uid="uid://intv0rq2amyu" path="res://Scripts/Retorno.gd" id="4_nw0m0"]
 [ext_resource type="PackedScene" uid="uid://o8k073hct35n" path="res://Scripts/porta.tscn" id="5_3upn7"]
@@ -14,7 +16,10 @@ size = Vector2(8, 208)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
 size = Vector2(152, 6)
 
-[node name="Casa Lenhador" type="Node2D" unique_id=474650144]
+[node name="Casa Lenhador" type="Node2D" unique_id=474650144 node_paths=PackedStringArray("jovem_spawn")]
+script = ExtResource("1_j2e6a")
+npc_scene = ExtResource("2_tubkb")
+jovem_spawn = NodePath("JovemSpawn")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=698764612]
 self_modulate = Color(0.5890956, 0.58909565, 0.5890954, 0.8156863)
